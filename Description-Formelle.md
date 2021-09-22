@@ -15,4 +15,8 @@ Nous voulons mettre en place plusieurs fonctionnalités
 
 ## Les contraintes éventuelles
 
+Nous allons rencontrer certaines contraintes, nous devons trouver une solution sur l'honnêté des utilisateurs, car certains individus peu scrupuleux pourrait gagner des points sur l'application alors qu'ils n'ont pas nettoyé l'endroit. 
+
+Nous devons aussi trouver des collaborateurs qui écouterons notre projet et nous aiderons pour les objets que les utilisateurs échangeront avec leurs points.
+
 ## Les solutions existante sur le marché et nos différences
