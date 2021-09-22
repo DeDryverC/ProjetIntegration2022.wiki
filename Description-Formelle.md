@@ -11,7 +11,10 @@ Elle travaille dans le milieux de l'informatique et aura donc une vision profess
 
 ## les fonctionnalités recherchés
 
-Nous voulons mettre en place plusieurs fonctionnalités
+Nous voulons mettre en place plusieurs fonctionnalités, premièrement une carte type Google Map avec un système ou des points géographique d'une certaine couleurs qui indiqueront les dépôts sauvage, et d'autre points qui indiqueront des décharges publique.
+
+Une seconde fonctionnalité serait d'avoir un système de compte d'utilisateur, afin d'avoir le système de point.
+Ensuite nous avons pensé a faire un forum de discussion autour de certains sujet écologique, ou pour organiser des covoiturages pour nettoyer les dépôts sauvage.
 
 ## Les différentes technologies intégrées, dans le cadre de ce projet d'intégration
 
