@@ -6,6 +6,9 @@ Nous avons plusieurs objectifs, nous voulons que notre planète devienne propre,
 
 Les utilisateurs cibles seront des individus de tout âge, qui aime protéger la planète et la rendre propre, ou alors ce serait des individus qui aime faire des rencontre autours de l'écologie.
 
+Le client est une personne qui trouve souvent des dépôts de déchet dans ses balades et qui veux donc une application permettant de signaler et organiser des collecte des déchet.
+
+Elle travaille dans le milieux de l'informatique et aura donc une vision professionnelle du projet.
 
 ## les fonctionnalités recherchés
 
