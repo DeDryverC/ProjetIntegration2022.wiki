@@ -21,4 +21,6 @@ Nous allons rencontrer certaines contraintes, nous devons trouver une solution s
 
 Nous devons aussi trouver des collaborateurs qui écouterons notre projet et nous aiderons pour les objets que les utilisateurs échangeront avec leurs points.
 
+Dernière contrainte, nous devons imaginer un outil de modération afin de protéger nos utilisateurs et rendre l'application propre, c'est a dire qu'il faut pas que certains utilisateurs pollue l'application de faux dépot sauvage, ou avoir des publications qui n'ont rien a voir avec les dépot sauvage / écologie etc...
+
 ## Les solutions existante sur le marché et nos différences
