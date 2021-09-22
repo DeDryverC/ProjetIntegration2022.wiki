@@ -24,3 +24,7 @@ Nous devons aussi trouver des collaborateurs qui écouterons notre projet et nou
 Dernière contrainte, nous devons imaginer un outil de modération afin de protéger nos utilisateurs et rendre l'application propre, c'est a dire qu'il faut pas que certains utilisateurs pollue l'application de faux dépot sauvage, ou avoir des publications qui n'ont rien a voir avec les dépot sauvage / écologie etc...
 
 ## Les solutions existante sur le marché et nos différences
+
+En ce qui concerne le tri des déchets et la récompense d'avoir prit les trajets en commun il n'existe pas d'application semblable à notre connaissance, si ce n'est les applications qui nous ont inspiré, à savoir yuca pour le scan du tri des déchets et WeWard pour la récompense.
+
+Pour les dépôts sauvages il existe une application qui réalise cet objectif mais elle n'est déployée que pour certaines communes et son but n'est pas de promouvoir le geste citoyen mais plutôt de faciliter le contact avec les communes en question.
