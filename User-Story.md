@@ -1,1 +1,37 @@
-# US1
+# US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil
+
+Description: 
+En tant qu'utilisateur je veux avoir accès à la carte des dépôts sauvages dès que je lance l'application, avant même de pouvoir me connecter
+
+Critères de validation:
+* L'user story sera validée lorsque l'utilisateur pourra télécharger l'application et accéder à la carte
+* L'user story sera validée lorsque l'utilisateur aura accès à la carte dès qu'il aura lancé l'application
+* L'user story sera validée lorsque l'utilisateur pourra voir les dépôts de déchets avant même d'être inscrit/connecté
+
+Estimation de la durée:
+30h en comptant les taches techniques liées à cette US: création de l'application et de l'écran d'accueil
+
+# US2 - En tant qu'utilisateur je veux pouvoir créer un compte
+S'inscrire de manière classique ou avec les réseaux sociaux
+
+# US3 - En tant qu'utilisateur je veux pouvoir me connecter à mon compte
+
+# US4 - En tant qu'utilisateur je veux pouvoir signaler un dépôts sauvage afin qu'il puisse être ramassé par d'autres utilisateurs
+
+# US5 - En tant que client je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+# US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateur de ma région
+
+# US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
+
+# US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
+
+# US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte
+
+# US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
+
+# US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties
+
+# US12 - En tant qu'utilisateur je veux avoir un historique de mes actions citoyennes
+
+# US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
