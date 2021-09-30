@@ -22,8 +22,9 @@ Description:
 En tant qu'utilisateur connecté je veux pouvoir signaler un dépôt de déchets en ajoutant une photo via l'onglet prévu à cet effet
 
 Critères de validation:
--L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
--L'user story sera validée lorsque l'utilisateur pourra ajouter une photo liée à son signalement de déchets
+
+*L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
+*L'user story sera validée lorsque l'utilisateur pourra ajouter une photo liée à son signalement de déchets
 
 Estimation de la durée:
 30h
