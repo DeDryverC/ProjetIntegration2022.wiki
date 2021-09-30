@@ -62,5 +62,31 @@ Estimation de la durée:
 # US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties
 
 # US12 - En tant qu'utilisateur je veux avoir un historique de mes actions citoyennes
+## Description
+Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur d'afficher l'historique de ses actions citoyennes. Les résumés d'action dans cet historique comprennent:
+- la date
+- le lieu
+- la description de l'action
+- le nombre de points récoltés lors de celle-ci.
+
+## Prérequis :
+- Avoir la db installée et connectée
+- Etre connecté
+
+## Maquette :
+![](http://image.noelshack.com/fichiers/2021/39/4/1632987595-maquette-app-citoyenne.jpg)
+## Critères de validation :
+- Avoir un onglet "historique" dans le profil utilisateur
+- Avoir accès à l'onglet dès lors que l'utilisateur sera connecté
+- Avoir une liste ordonnée des dernières actions citoyenne en fonction de la date, le nombre de points récolté ainsi que le lieu
+- Ne pas avoir accès à l'onglet si l'on est pas connecté
+- Avoir un message qui indique à l'utilisateur que son historique est vide si tel est le cas
+- Pouvoir quitter l'onglet pour retourner sur le reste de l'application
+
+## Taches techniques:
+- Installation de la db si pas encore fait
+
+## Estimation de la durée:
+- 15h
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
