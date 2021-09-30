@@ -33,6 +33,18 @@ Estimation de la durée:
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateur de ma région
 
+Description:
+En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, 
+
+Critères de validation:
+-L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet
+-L'user story sera validée lorsque l'utilisateur pourra préciser l'heure et le point de rendez vous sur l'onglet des organisations
+-L'user story sera validée lorsque l'utilisateur pourra partager sa collecte sur l'application après avoir rentré les informations
+-L'user story sera validée lorsque les utilisateurs proches de la collecte recevront une notification leur signalant l'organisation de celle-ci
+
+Estimation de la durée:
+15h
+
 # US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
