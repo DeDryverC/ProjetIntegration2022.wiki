@@ -24,16 +24,7 @@ S'inscrire de manière classique ou avec les réseaux sociaux
 
 # US4 - En tant qu'utilisateur je veux pouvoir signaler un dépôts sauvage afin qu'il puisse être ramassé par d'autres utilisateurs
 
-Description:
-En tant qu'utilisateur connecté je veux pouvoir signaler un dépôt de déchets en ajoutant une photo via l'onglet prévu à cet effet. Ce signalement sera accompagné de donnée GPS précise permettant de le situer sur la carte.
-
-Critères de validation:
-
-* L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
-* L'user story sera validée lorsque l'utilisateur pourra ajouter une photo liée à son signalement de déchets
-
-Estimation de la durée:
-30h
+https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veux-pouvoir-signaler-un-d%C3%A9p%C3%B4ts-sauvage-afin-quil-puisse-%C3%AAtre-ramass%C3%A9-par-dautres-utilisa
 
 # US5 - En tant que client je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
