@@ -77,6 +77,35 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 <a href="https://trello.com/c/3tA8IkeN"># US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte</a>
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
+## Description :
+En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des contreparties.
+
+## Prérequis:
+- Base de données mise en place.
+- Système d'inscription et de connexion mis en place (US2-US3).
+- Système de points mis en place (US9).
+
+## Scénarios: 
+- Dans l'application, il y a l'onglet "Contreparties" permettant à l'utilisateur d'accéder à la page dédiée à la boutique des contreparties.
+- Après avoir dépensé ses points dans une contrepartie, un message confirmant l'achat s'affiche sur l'écran de l'utilisateur.
+- Si le nombre de points que possèdent l'utilisateur n'est pas suffisant pour acheter la contrepartie, un message d'information apparait sur l'écran de l'utilisateur afin de lui indiquer pourquoi l'achat n'a pas pu être effectué.
+
+## Critères de validation:
+- L'User Story sera validée si un utilisateur "visiteur" (non-connecté) n'a pas accès à la boutique et est redirigé vers la page d'inscription de l'application lorsqu'il souhaite accéder à celle-ci.
+- L'User Story sera validée lorsque une page boutique permettant aux utilisateurs connectés de dépenser leurs points gagnés sera mise en place.
+- L'User Story sera validée lorsque les points de l'utilisateur seront visibles dans la page boutique.
+- L'User Story sera validée lorsque les lots seront présents et "achetables" dans la boutique des contreparties.
+- L'User Story sera validée lorsque la barre de navigation permettant à l'utilisateur d'accéder aux autres fonctionnalités de l'application sera présente sur la page des contreparties.
+
+## Tâches techniques liées à la User Story:
+- Mise en place de la db.
+
+## Estimation de la durée: 
+20h
+
+## Maquette:
+![MaquetteUS10](https://user-images.githubusercontent.com/63374771/135476168-8be7dfdd-efae-4bc5-9825-df5305eed64c.png)<br>
+
 
 # US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties
 
