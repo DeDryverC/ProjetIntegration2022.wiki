@@ -35,28 +35,28 @@ En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déch
 Les autres utilisateurs connectés pourront voir les collectes organisées à proximité et s'y ajouter en tant que participants.
 
 ## Prérequis :
-- Base de données mise en place
-- Utilisateur connecté (US de connexion)
-- Page d'accueil (US de page d'accueil)
+* Base de données mise en place
+* Utilisateur connecté (US de connexion)
+* Page d'accueil (US de page d'accueil)
 
 ## Scénario : 
-- Pour accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes options en bas de l'écran, soit en cliquant sur un dépôt directement sur la carte.
-- Une fois une collecte organisée, un message d'enregistrement apparaît à l'écran et un mail est envoyé à l'organisateur. Une notification est également envoyée aux utilisateurs situés à proximité de la collecte.
-- En cas d'une mise en place d'une collecte autour d'un dépôt trop éloigné de votre position ou à une heure inappropriée, un message d'erreur apparaît à l'écran.
-- Si je suis un utilisateur non connecté et que je veux organiser une collecte, en cliquant sur le dépôt sur la carte, cela me redirigera vers un onglet de connexion/inscription.
+* Pour accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes options en bas de l'écran, soit en cliquant sur un dépôt directement sur la carte.
+* Une fois une collecte organisée, un message d'enregistrement apparaît à l'écran et un mail est envoyé à l'organisateur. Une notification est également envoyée aux utilisateurs situés à proximité de la collecte.
+* En cas d'une mise en place d'une collecte autour d'un dépôt trop éloigné de votre position ou à une heure inappropriée, un message d'erreur apparaît à l'écran.
+* Si je suis un utilisateur non connecté et que je veux organiser une collecte, en cliquant sur le dépôt sur la carte, cela me redirigera vers un onglet de connexion/inscription.
 
 ## Critères de validation:
--L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet
--L'user story sera validée lorsque l'utilisateur pourra préciser l'heure et le point de rendez vous sur l'onglet des organisations
--L'user story sera validée lorsque l'utilisateur pourra partager sa collecte sur l'application après avoir rentré les informations
--L'user story sera validée lorsque les utilisateurs proches de la collecte recevront une notification leur signalant l'organisation de celle-ci
-- Un formulaire composé d'un champ Nom, emplacement de dépôt, date et heure, participants.
+* L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet
+* L'user story sera validée lorsque l'utilisateur pourra préciser l'heure et le point de rendez vous sur l'onglet des organisations
+* L'user story sera validée lorsque l'utilisateur pourra partager sa collecte sur l'application après avoir rentré les informations
+* L'user story sera validée lorsque les utilisateurs proches de la collecte recevront une notification leur signalant l'organisation de celle-ci
+* Un formulaire composé d'un champ Nom, emplacement de dépôt, date et heure, participants.
 
 ## Tâches Techniques:
-- Mise en place de la DB.
-- Création d'un formulaire d'enregistrement de collectes.
-- Mise en place de la carte.
-- Mise en place d'une route dans l'API.
+* Mise en place de la DB.
+* Création d'un formulaire d'enregistrement de collectes.
+* Mise en place de la carte.
+* Mise en place d'une route dans l'API.
 
 ## Estimation de la durée:
 15h
