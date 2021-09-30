@@ -1,3 +1,9 @@
+# Description des utilisateurs
+**Visiteur** : Utilisateur non connecté, peut juste accéder à la carte sans pouvoir accéder aux collectes et aux autres fonctionnalités
+**Connecté** : Utilisateur connecté, peut accéder à toutes les fonctionnalités de l'application
+**Administrateur** : Utilisateur connecté, possédant les droits pour accéder aux fonctionnalités de l'application mais également pour les modérer
+
+
 # US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil
 
 Description: 
