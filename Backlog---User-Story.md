@@ -71,7 +71,7 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur d'
 
 ## Prérequis :
 - Avoir la db installée et connectée
-- Etre connecté
+- Etre connecté à l'application
 
 ## Maquette :
 ![](http://image.noelshack.com/fichiers/2021/39/4/1632987595-maquette-app-citoyenne.jpg)
