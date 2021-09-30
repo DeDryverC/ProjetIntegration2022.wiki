@@ -71,7 +71,7 @@ En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déch
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
 
-# US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte
+<a href="https://trello.com/c/3tA8IkeN"># US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte</a>
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
