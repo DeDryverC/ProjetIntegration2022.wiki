@@ -64,7 +64,10 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 15h
 
 ## Maquette
-![MaquetteUS6](https://user-images.githubusercontent.com/49406566/135416979-7b82526a-5744-4ae3-bd59-7ad5fbf294b9.PNG)
+### Emplacement US
+![MaquetteUS6](https://user-images.githubusercontent.com/49406566/135416979-7b82526a-5744-4ae3-bd59-7ad5fbf294b9.PNG)<br>
+### Formulaire collecte
+![MaquetteUS6P2](https://user-images.githubusercontent.com/49406566/135424152-610c5552-efc2-491f-b010-fcd8bed7bdc4.PNG)
 
 
 # US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
