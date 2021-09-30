@@ -87,7 +87,7 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur d'
 - [ ] Installation de la db si pas encore fait
 - [ ] Créer l'onglet "historique"
 - [ ] Réaliser la connexion avec la base de données
-- [ ] Afficher les actions réalisées par l'utilisateur
+- [ ] Récupérer et afficher les actions réalisées par l'utilisateur
 - [ ] Permettre à l'utilisateur de retourner à la page d'accueil ou à un autre onglet
 
 ## Estimation de la durée:
