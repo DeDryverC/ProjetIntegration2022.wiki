@@ -39,32 +39,32 @@ Estimation de la durée:
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateur de ma région
 
-Description:
+## Description:
 En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, 
 
-Prérequis :
+## Prérequis :
 - Base de données mise en place
 - Utilisateur connecté
 
-Scénario : 
+## Scénario : 
 - Pour accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes options en bas de l'écran, soit en cliquant sur un dépôt directement sur la carte.
 - Une fois une collecte organisée, un message d'enregistrement apparaît à l'écran et un mail est envoyé à l'organisateur. Une notification est également envoyée aux utilisateurs situés à proximité de la collecte.
 - En cas d'une mise en place d'une collecte autour d'un dépôt trop éloigné de votre position ou à une heure inappropriée, un message d'erreur apparaît à l'écran.
 
-Critères de validation:
+## Critères de validation:
 -L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet
 -L'user story sera validée lorsque l'utilisateur pourra préciser l'heure et le point de rendez vous sur l'onglet des organisations
 -L'user story sera validée lorsque l'utilisateur pourra partager sa collecte sur l'application après avoir rentré les informations
 -L'user story sera validée lorsque les utilisateurs proches de la collecte recevront une notification leur signalant l'organisation de celle-ci
 - Un formulaire composé d'un champ Nom, emplacement de dépôt, date et heure, participants.
 
-Tâches Techniques:
+## Tâches Techniques:
 - Mise en place de la DB.
 - Mise en place du GUI formulaire.
 - Mise en place de la carte.
 - Mise en place d'une route dans l'API.
 
-Estimation de la durée:
+## Estimation de la durée:
 15h
 
 # US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
