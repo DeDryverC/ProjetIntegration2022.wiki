@@ -31,7 +31,7 @@ https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veu
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
 
 Description:<br>
-En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y ajouter des nouveaux participants, d'y fixer une date et une heure, un emplacement. 
+En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y ajouter des nouveaux participants, d'y fixer une date et une heure, un emplacement. 
 
 Prérequis :
 - Base de données mise en place
