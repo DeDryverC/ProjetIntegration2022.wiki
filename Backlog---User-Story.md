@@ -55,6 +55,9 @@ En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déch
 - Mise en place de la carte.
 - Mise en place d'une route dans l'API.
 
+## Maquette
+![MaquetteUS6](https://user-images.githubusercontent.com/49406566/135416979-7b82526a-5744-4ae3-bd59-7ad5fbf294b9.PNG)
+
 ## Estimation de la durée:
 15h
 
