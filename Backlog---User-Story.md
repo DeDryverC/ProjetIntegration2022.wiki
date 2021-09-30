@@ -75,9 +75,9 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 
 # US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties
 
-# US12 - En tant qu'utilisateur je veux avoir un historique de mes actions citoyennes
+# US12 - En tant qu'utilisateur connecté je veux avoir un historique de mes actions citoyennes
 ## Description
-Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur d'afficher l'historique de ses actions citoyennes. Les résumés d'action dans cet historique comprennent:
+Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur connecté d'afficher l'historique de ses actions citoyennes. Les résumés d'action dans cet historique comprennent:
 - la date
 - le lieu
 - la description de l'action
