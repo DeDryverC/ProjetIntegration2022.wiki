@@ -26,7 +26,7 @@ S'inscrire de manière classique ou avec les réseaux sociaux
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
 
-# US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte [Andréas Bombaert]
+# US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
