@@ -105,7 +105,7 @@ En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des c
 - Mise en place de la db.
 
 ## Estimation de la durée: 
-20h
+25h
 
 ## Maquette:
 ![MaquetteUS10](https://user-images.githubusercontent.com/63374771/135476168-8be7dfdd-efae-4bc5-9825-df5305eed64c.png)<br>
