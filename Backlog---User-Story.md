@@ -76,7 +76,11 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 
 <a href="https://trello.com/c/3tA8IkeN"># US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte</a>
 
-# US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
+# US9 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
+
+
+# US10 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
+
 ## Description :
 En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des contreparties.
 
@@ -106,8 +110,6 @@ En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des c
 ## Maquette:
 ![MaquetteUS10](https://user-images.githubusercontent.com/63374771/135476168-8be7dfdd-efae-4bc5-9825-df5305eed64c.png)<br>
 
-
-# US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties
 
 # US12 - En tant qu'utilisateur connecté je veux avoir un historique de mes actions citoyennes
 ## Description
