@@ -143,3 +143,6 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 - 15h
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
+
+# US14 US14 - En tant que modérateur, je veux avoir une interface de modération des photos de dépôts afin d'éviter certains contenus inappropriés [C2DRIC]
+[TRELLO - US14](https://trello.com/c/WQW5jHbS)
