@@ -1,0 +1,1 @@
+Les utilisateurs ciblés seront des personne qui veulent nettoyer leur régions tout en ayant des contrepartie.
