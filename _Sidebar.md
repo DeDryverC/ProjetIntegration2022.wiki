@@ -24,11 +24,21 @@
 * [Aspects "Intégration" du projet]()
 
 # Sprints 
+* [Sprint 1]()
+* [Sprint 2]()
+* [Sprint 3]()
+* [Sprint 4]()
+* [Sprint 5]()
 
 # Technologies
 * [Technologies utilisées et justifications]()
 
 # Architecture et Schémas
+* [Architcture globale du projet]()
+* [Bonnes pratiques / Linter]()
+* [Structure du backend]()
+* [Structure de la DB]()
+* [Présentation de l'API]()
 
 # Testing
 * [Tests Unitaires et code coverage]()
