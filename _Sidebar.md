@@ -44,13 +44,17 @@
 * [Réflexions et mesures mises en place dans le contexte du GDPR]()
 
 # RSE
-* []()
+* [Réflexions et mesures mises en place en rapport avec le RSE]()
 
 # A mettre en avant
+* [Aspects du projet à mettre en valeur]()
 
 # Manuel d'installation
+* [Installation du projet]()
 
 # Ressources
+* [Ressources utiles dans le cadre du projet]()
 
 # Résumés personnels
+* [Avis et conclusion de chaque étudiant sur la projet]()
 
