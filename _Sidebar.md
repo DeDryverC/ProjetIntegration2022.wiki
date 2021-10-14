@@ -1,8 +1,8 @@
 # Liens
 * [Application]()
 * [Gestionnaire de sources]()
-* [Trello]()
-* [Clockify]()
+* [Trello](https://trello.com/b/Pm1fHYFV/projet-dint%C3%A9gration)
+* [Clockify](https://clockify.me/tracker)
 * [Vidéo de présentation]()
 
 # Projet
