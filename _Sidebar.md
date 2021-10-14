@@ -16,24 +16,35 @@
 * [Envies et avis du client (notes de réunions]()
 
 # Backlog
+* [Les différents types d'utilisateurs]()
+* [Liste des US]()
+* [Descriptions des US]()
 
 # Intégration
+* [Aspects "Intégration" du projet]()
 
 # Sprints 
 
 # Technologies
+* [Technologies utilisées et justifications]()
 
 # Architecture et Schémas
 
 # Testing
+* [Tests Unitaires et code coverage]()
+* [Autres Tests]()
 
 # Sécurité
+* [Aspects Sécurités au niveau su projet]()
  
 # Devops
+* [Aspets Devops en rapport avec le projet]()
 
 # GDPR
+* [Réflexions et mesures mises en place dans le contexte du GDPR]()
 
 # RSE
+* []()
 
 # A mettre en avant
 
