@@ -1,0 +1,1 @@
+Le client est une personne qui trouve souvent des dépôts de déchet dans ses balades et qui veux donc une application permettant de signaler et organiser des collecte des déchet. <br>Elle travaille dans le milieux de l'informatique et aura donc une vision professionnelle du projet.
