@@ -1,2 +1,0 @@
-<a href="https://trello.com/b/Pm1fHYFV/projet-dint%C3%A9gration"> Notre trello </a>
-<br> <a href="https://clockify.me/reports/summary?start=2021-09-20T00:00:00.000Z&end=2021-09-26T23:59:59.999Z">Notre clockify</a> 
