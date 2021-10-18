@@ -11,5 +11,11 @@ Les deux premières user stories dont il avait été décidé qu'elles devraient
 
 De ce sprint est également ressorti que nous n'aurions pas du mettre la connexion dans les US prioritaires et que l'utilisateur serait probablement freiné par l'obligation de devoir se créer un compte pour accéder aux fonctionnalités basiques de l'application. Nous devons donc revoir l'ordre de priorité des US pour qu'elles soient orienté pour arranger l'utilisateur avant le développeur.
 
+Nous n'avons aussi pas beaucoup appliqué la méthodologie scrum alors que celle-ci nous serait clairement utile.
 
 ## Rétrospective
+A partir de maintenant nous devons donc faire plus attention à bien appliquer la méthodologie scrum et bien penser à utiliser tous les outils que nous avons à notre disposition: Trello, Clockify, Discord, Teams, etc
+
+Nous pouvons aussi revoir nos estimations de durée en fonction de comment nous avons déjà avancé et par conséquent adapter la quantité d'user stories que nous aimerions finir pour la fin du prochain sprint.
+
+Nous pourrions également nous focaliser sur les fonctionnalités disponibles sans connexion avant d'implémenter la suite pour que l'utilisateur aie l'occasion de voir les capacités de l'application avant de décider de s'inscrire.
