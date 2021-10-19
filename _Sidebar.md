@@ -16,7 +16,7 @@
 * [Envies et avis du client (notes de réunions](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Notes-prises-avec-Client)
 
 # Backlog
-* [Les différents types d'utilisateurs](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Pr%C3%A9sentation-utilisateurs-cibles)
+* [Les différents types d'utilisateurs](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Différents-types-d'utilisateurs)
 * [Liste des US](https://github.com/DeDryverC/ProjetIntegration2022/wiki/US-Ordonn%C3%A9es)
 * [Descriptions des US](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Backlog---User-Story)
 
