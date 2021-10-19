@@ -6,18 +6,25 @@
 
 # US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil
 
-Description: 
+<details>
+
+## Description: 
 En tant qu'utilisateur je veux avoir accès à la carte des dépôts sauvages dès que je lance l'application, avant même de pouvoir me connecter
 
-Critères de validation:
+## Critères de validation:
 * L'user story sera validée lorsque l'utilisateur pourra télécharger l'application et accéder à la carte
 * L'user story sera validée lorsque l'utilisateur aura accès à la carte dès qu'il aura lancé l'application
 * L'user story sera validée lorsque l'utilisateur pourra voir les dépôts de déchets avant même d'être inscrit/connecté
 
-Estimation de la durée:
+## Estimation de la durée:
 30h en comptant les taches techniques liées à cette US: création de l'application et de l'écran d'accueil
 
+</details>
+
 # US2 - En tant qu'utilisateur je veux pouvoir créer un compte
+
+<details>
+
 ## Description:
 En tant qu'utilisateur je veux pouvoir créer un compte pour accéder à toutes les fonctionnalités de l'application.
 
@@ -29,7 +36,23 @@ En tant qu'utilisateur je veux pouvoir créer un compte pour accéder à toutes 
 ## Estimation de la durée:
 10h
 
+</details>
+
 # US3 - En tant qu'utilisateur je veux pouvoir me connecter à mon compte
+<details>
+
+##Description:
+En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéder à mes informations, à mes points, aux fonctionnalités
+
+## Critères de validation:
+- L'user story sera validée lorsque l'utilisateur aura accès à l'interface de connexion dès son arrivée sur l'application
+- L'user story sera validée lorsque l'utilisateur aura accès à l'interface de connexion lorsqu'il voudra accéder à une fonctionnalité
+- L'user story sera validée lorsque l'utilisateur aura accès à son compte, ses informations et les fonctionnalités lorsqu'il sera connecté
+
+## Estimation de la durée:
+5h
+
+</details>
 
 # US4 - En tant qu'utilisateur je veux pouvoir signaler un dépôts sauvage afin qu'il puisse être ramassé par d'autres utilisateurs
 
@@ -38,6 +61,8 @@ https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veu
 # US5 - En tant que client je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
+
+<details>
 
 ## Description:<br>
 En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y ajouter des nouveaux participants, d'y fixer une date et une heure, un emplacement. <br>
@@ -78,17 +103,50 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 ### Formulaire collecte
 ![MaquetteUS6P2](https://user-images.githubusercontent.com/49406566/135424152-610c5552-efc2-491f-b010-fcd8bed7bdc4.PNG)
 
+</details>
+
 
 # US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
 
+<details>
+
+Nous devrons mettre en place une fonctionnalité qui permet de scanner un produit de la vie courante grâce a son code barre, dans le même type que l'application Yuka, mais ici ce serait pour savoir comment bien trier ce déchet afin d'optimiser le recyclage.
+
+## Prérequis :
+Avoir une Homepage de l'application.
+Avoir une navigation.
+Utilisateur cible:
+Un utilisateur qui cherche a trier correctement ses produits méangers.
+
+## Description :
+Nous devrons mettre en place un nouvel onglet dans la navigation qui nous meneras sur une page de scan, ou il y aura un bouton "Scanner un produit" et lorsqu'on clique dessus, cela activera l'appareil photo qui détectera un code barre et l'analysera, afin d'avoir le numero de produit et a l'aide d'une base de donnée ( que l'on va créer dans une TT associée a cette US) qui renverra les différentes information sur le tri du produit en fonction de la région ou se trouve l'utilisateur . Il pourra fermer cette page d'information via un bouton situé en haut de la page, ce qui le mènera a la page de scan.
+
+## Cas a tester :
+Si le numero produit ne correspond a aucun produit
+Si le produit n'est pas enregistrer dans notre API
+
+## Critère de validation :
+Avoir une page de scan avec un bouton pour actionner l'appareil photo
+détection du code barre et envois de requêtes a la BDD
+Affichage du produit et de la manière de comment il doit être trié
+Avoir un bouton retour afin de scanner d'autre produits.
+
+## Estimation du temps :
+30h
+
+</details>
+
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
 
-<a href="https://trello.com/c/3tA8IkeN"># US9 - En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte</a>
+# US9 - [En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte](https://trello.com/c/3tA8IkeN)
+
 
 # US9 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
 
 # US10 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
+
+<details>
 
 ## Description :
 En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des contreparties.
@@ -119,8 +177,12 @@ En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des c
 ## Maquette:
 ![MaquetteUS10](https://user-images.githubusercontent.com/63374771/135476168-8be7dfdd-efae-4bc5-9825-df5305eed64c.png)<br>
 
+</details>
 
 # US12 - En tant qu'utilisateur connecté je veux avoir un historique de mes actions citoyennes
+
+<details>
+
 ## Description
 Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur connecté d'afficher l'historique de ses actions citoyennes. Les résumés d'action dans cet historique comprennent:
 - la date
@@ -150,6 +212,8 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 
 ## Estimation de la durée:
 - 15h
+
+</details>
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
 
