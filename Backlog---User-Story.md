@@ -18,7 +18,16 @@ Estimation de la durée:
 30h en comptant les taches techniques liées à cette US: création de l'application et de l'écran d'accueil
 
 # US2 - En tant qu'utilisateur je veux pouvoir créer un compte
-S'inscrire de manière classique ou avec les réseaux sociaux
+## Description:
+En tant qu'utilisateur je veux pouvoir créer un compte pour accéder à toutes les fonctionnalités de l'application.
+
+## Critères de validation:
+-L'user story sera validée lorsque l'utilisateur pourra se créer un compte de manière classique avec un pseudo / email / mot de passe
+-L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte dès son arrivée sur l'application
+-L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte lorsqu'il voudra accéder à des fonctionnalités de l'application
+
+## Estimation de la durée:
+10h
 
 # US3 - En tant qu'utilisateur je veux pouvoir me connecter à mon compte
 
