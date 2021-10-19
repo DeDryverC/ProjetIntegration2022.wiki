@@ -65,7 +65,7 @@ h
 
 </details>
 
-# US5 - En tant que client je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
 
