@@ -89,22 +89,7 @@ Si c'est un utilisateur non connecté, il sera redirigé vers une page de connex
 
 # US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
-<details>
-
-## Description:
-
-
-## Critères de validation:
-- 
-
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
+[TRELLO - US5](https://trello.com/c/WQW5jHbS)
 
 </details>
 
@@ -188,78 +173,17 @@ Avoir un bouton retour afin de scanner d'autre produits.
 
 </details>
 
-# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
-
-<details>
-
-## Description:
-
-
-## Critères de validation:
-- 
-
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
-
-</details>
-
 # US9 - [En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte](https://trello.com/c/3tA8IkeN)
 
 </details>
 
-# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
-<details>
-
-## Description:
-
-
-## Critères de validation:
-- 
-
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
+# US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
 </details>
 
-# US9 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
-</details>
-
-# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
-
-<details>
-
-## Description:
-
-
-## Critères de validation:
-- 
-
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
-
-</details>
-
-# US10 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
+# US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
 
 <details>
 
@@ -332,51 +256,8 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
 
-</details>
-
-# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
-
-<details>
-
-## Description:
 
 
-## Critères de validation:
-- 
-
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
-
-</details>
-
-# US14 US14 - En tant que modérateur, je veux avoir une interface de modération des photos de dépôts afin d'éviter certains contenus inappropriés [C2DRIC]
-[TRELLO - US14](https://trello.com/c/WQW5jHbS)
-
-</details>
-
-# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
-
-<details>
-
-## Description:
 
 
-## Critères de validation:
-- 
 
-## TT
-- 
-
-## Tâche a réaliser
-- 
-
-## Estimation de la durée:
-h
-
-</details>
