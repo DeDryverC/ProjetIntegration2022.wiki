@@ -52,6 +52,19 @@ En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéde
 
 https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veux-pouvoir-signaler-un-d%C3%A9p%C3%B4ts-sauvage-afin-quil-puisse-%C3%AAtre-ramass%C3%A9-par-dautres-utilisa
 
+<details>
+
+## Description:
+
+
+## Critères de validation:
+-
+
+## Estimation de la durée:
+h
+
+</details>
+
 # US5 - En tant que client je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
