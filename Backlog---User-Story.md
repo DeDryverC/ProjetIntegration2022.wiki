@@ -55,13 +55,30 @@ https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veu
 <details>
 
 ## Description:
+En tant qu'utilisateur connecté témoins d'un dépôts sauvage, je veux pouvoir le signaler dans un formulaire prévu à cet effet. Le signalement sera obligatoirement accompagnée de données GPS permettant de la situer sur la carte.
 
+La signalisation d'un dépôts est prévue pour être envoyée au serveur avec une ou plusieurs photos(max 5) du dépôts, mais elle peut ne contenir aucune photo. La connexion à internet et la localisation par GPS sont évidement requise pour pouvoir signaler un dépôts.
 
 ## Critères de validation:
--
+-L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
+-L'user story sera validée lorsque l'utilisateur pourra ajouter une ou plusieurs photos liée à son signalement de déchets
+-L'user story sera validée lorsque le dépôts sera visible sur la carte sur l'écran principal
+-L'user story sera validée si seul un utilisateur connecté peut signaler un dépôts
+
+## TT
+Envoyer et enregistrer une photo sur le serveur
+Collecter les donnée GPS du téléphone de l'utilisateur
+Vérifier le statut de l'utilisateur (connexion)
+
+## Tâche a réaliser
+Présence de la signalisation sur la carte => Donnée GPS correcte
+Présence de la signalisation sur la carte => Affichage sur la carte
+Présence de la/des photo(s) dans la publication
+Présence d'une description dans la pubication
+Redirection vers une connexion si l'utilisateur n'est pas connecté et impossibilité de signaler tant qu'il n'est pas connecté
 
 ## Estimation de la durée:
-h
+30h
 
 </details>
 
