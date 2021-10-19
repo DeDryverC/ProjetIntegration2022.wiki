@@ -256,6 +256,36 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
 
+# US14 - En tant qu'utilisateur je veux pouvoir m'inscrire via les réseaux sociaux
+
+<details>
+
+## Contexte :
+Nous aimerions que l'utilisateur puisse s'authentifier avec des services très rependus tels que Google, Facebook etc... afin de simplifier l'authentification et cela permettrais une simplicité dans le cas l'utilisateur perd son compte.
+
+## Prérequis :
+Avoir une page de connexion.
+Utilisateur cible:
+Un utilisateur connecté sur d'autre réseaux et qui préfère ne pas perdre du temps sur l'inscription ou connexion a son compte.
+
+## Description :
+Nous devrons ajouter dans le menu d'inscription et de connexion, plusieurs boutons pour se connecter a un service de son choix (Facebook, Google etc...), et récupérer certaines informations afin de gagner du temps sur l'inscription ou connexion de l'utilisateur.
+
+
+## Critère de validation :
+* Avoir un bouton de connexion a Google
+* Avoir un bouton de connexion a Facebook
+* Avoir des champs déjà pré-rempli grâce a la connexion et aux informations partagés.
+
+## Estimation du temps :
+10h
+
+</details
+
+
+# US15 - En tant que modérateur, j'aimerais avoir une liste des notifications de modération afin de pouvoir y accéder rapidement.
+
+# US16 - En tant que modérateur, j'aimerais disposer de boutons de modération afin de supprimer / sanctionner du contenu inapproprié.
 
 
 
