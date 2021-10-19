@@ -174,13 +174,23 @@ Avoir un bouton retour afin de scanner d'autre produits.
 </details>
 
 # US9 - [En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte]
+
 <details>
+
 ## Description 
+
 En tant que modérateur il faut que je puisse contrôler les validation de collecte de déchet afin d'éviter que des utilisateurs malveillants puissent contourner le système et profiter de compensation sans avoir fait la collecte 
 
 ## Critère d'acceptation 
+
 - L' US sera considérée comme valide lorsque le modérateur recevra la liste entière des nouvelles demande de validation
 - L' US sera considérée comme valide lorsque le modérateur pourra valider ou refuser une colecte
+
+## Test a réaliser
+
+- La collecte est validée
+- La collecte est refusée
+- Une nouvelle demande de collecte est bien reçue par le modérateur
 
 </details>
 
