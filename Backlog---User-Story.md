@@ -23,9 +23,9 @@ En tant qu'utilisateur je veux avoir accès à la carte des dépôts sauvages d�
 En tant qu'utilisateur je veux pouvoir créer un compte pour accéder à toutes les fonctionnalités de l'application.
 
 ## Critères de validation:
--L'user story sera validée lorsque l'utilisateur pourra se créer un compte de manière classique avec un pseudo / email / mot de passe
--L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte dès son arrivée sur l'application
--L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte lorsqu'il voudra accéder à des fonctionnalités de l'application
+- L'user story sera validée lorsque l'utilisateur pourra se créer un compte de manière classique avec un pseudo / email / mot de passe
+- L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte dès son arrivée sur l'application
+- L'user story sera validée lorsque l'utilisateur pourra avoir accès à la création de compte lorsqu'il voudra accéder à des fonctionnalités de l'application
 
 ## Estimation de la durée:
 10h
@@ -50,32 +50,37 @@ En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéde
 
 # US4 - En tant qu'utilisateur je veux pouvoir signaler un dépôts sauvage afin qu'il puisse être ramassé par d'autres utilisateurs
 
-https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veux-pouvoir-signaler-un-d%C3%A9p%C3%B4ts-sauvage-afin-quil-puisse-%C3%AAtre-ramass%C3%A9-par-dautres-utilisa
 
 <details>
+
+https://trello.com/c/EM7InGbd/28-us-4-en-tant-quutilisateur-connect%C3%A9-je-veux-pouvoir-signaler-un-d%C3%A9p%C3%B4ts-sauvage-afin-quil-puisse-%C3%AAtre-ramass%C3%A9-par-dautres-utilisa
 
 ## Description:
 En tant qu'utilisateur connecté témoins d'un dépôts sauvage, je veux pouvoir le signaler dans un formulaire prévu à cet effet. Le signalement sera obligatoirement accompagnée de données GPS permettant de la situer sur la carte.
 
 La signalisation d'un dépôts est prévue pour être envoyée au serveur avec une ou plusieurs photos(max 5) du dépôts, mais elle peut ne contenir aucune photo. La connexion à internet et la localisation par GPS sont évidement requise pour pouvoir signaler un dépôts.
 
+## Description de l'utilisateur
+L'utilisateur est une personne qui possède un compte auquel il est connectée et qui veux signaler un dépôts sauvage.
+Si c'est un utilisateur non connecté, il sera redirigé vers une page de connexion.
+
 ## Critères de validation:
--L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
--L'user story sera validée lorsque l'utilisateur pourra ajouter une ou plusieurs photos liée à son signalement de déchets
--L'user story sera validée lorsque le dépôts sera visible sur la carte sur l'écran principal
--L'user story sera validée si seul un utilisateur connecté peut signaler un dépôts
+- L'user story sera validée lorsque l'utilisateur aura accès à l'onglet lui permettant de signaler un dépôt de déchets
+- L'user story sera validée lorsque l'utilisateur pourra ajouter une ou plusieurs photos liée à son signalement de déchets
+- L'user story sera validée lorsque le dépôts sera visible sur la carte sur l'écran principal
+- L'user story sera validée si seul un utilisateur connecté peut signaler un dépôts
 
 ## TT
-Envoyer et enregistrer une photo sur le serveur
-Collecter les donnée GPS du téléphone de l'utilisateur
-Vérifier le statut de l'utilisateur (connexion)
+- Envoyer et enregistrer une photo sur le serveur
+- Collecter les donnée GPS du téléphone de l'utilisateur
+- Vérifier le statut de l'utilisateur (connexion)
 
 ## Tâche a réaliser
-Présence de la signalisation sur la carte => Donnée GPS correcte
-Présence de la signalisation sur la carte => Affichage sur la carte
-Présence de la/des photo(s) dans la publication
-Présence d'une description dans la pubication
-Redirection vers une connexion si l'utilisateur n'est pas connecté et impossibilité de signaler tant qu'il n'est pas connecté
+- Présence de la signalisation sur la carte => Donnée GPS correcte
+- Présence de la signalisation sur la carte => Affichage sur la carte
+- Présence de la/des photo(s) dans la publication
+- Présence d'une description dans la pubication
+- Redirection vers une connexion si l'utilisateur n'est pas connecté et impossibilité de signaler tant qu'il n'est pas connecté
 
 ## Estimation de la durée:
 30h
@@ -83,6 +88,25 @@ Redirection vers une connexion si l'utilisateur n'est pas connecté et impossibi
 </details>
 
 # US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
 
@@ -162,11 +186,78 @@ Avoir un bouton retour afin de scanner d'autre produits.
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
 
+</details>
+
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
+
 # US9 - [En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte](https://trello.com/c/3tA8IkeN)
 
+</details>
+
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
 
 # US9 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
+</details>
+
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
 
 # US10 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
 
@@ -241,5 +332,51 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
 
+</details>
+
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
+
 # US14 US14 - En tant que modérateur, je veux avoir une interface de modération des photos de dépôts afin d'éviter certains contenus inappropriés [C2DRIC]
 [TRELLO - US14](https://trello.com/c/WQW5jHbS)
+
+</details>
+
+# US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
+
+<details>
+
+## Description:
+
+
+## Critères de validation:
+- 
+
+## TT
+- 
+
+## Tâche a réaliser
+- 
+
+## Estimation de la durée:
+h
+
+</details>
