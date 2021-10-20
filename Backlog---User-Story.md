@@ -89,7 +89,61 @@ Si c'est un utilisateur non connecté, il sera redirigé vers une page de connex
 
 # US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
 
+<details>
+
 [TRELLO - US5](https://trello.com/c/WQW5jHbS)
+
+En tant que modérateur, je veux avoir une interface de modération des photos de dépôts afin d'éviter certains contenus inappropriés 
+
+## Contexte:
+
+* Les dépôts sauvages de déchets seront signalé par des utilisateurs qui, lorsqu'ils se promènes, ils tombent sur ces fameux dépôts, et ainsi ils prennent une photo et postent une publication à l'endroit sur la carte ou se trouve ce dépôt.
+* Ces dépôts peuvent être nettoyé par des bénévoles qui l'ont repéré via l'application, lorsque ce point est nettoyé, ils le déclarent sur l'application et ainsi ils gagnent des points (en prenant une photo des déchets et du points nettoyé (en prenant une photo par le même angle lors de la déclaration du dépôts)
+
+## Prérequis 
+* Création / connection a un compte utilisateur [US2 - US3]
+* Avoir un onglet profil
+* Avoir un page d'accueil fonctionnelle [US1]
+* Avoir des signalement de dépôt sauvage [US4]
+* Avoir des signalement de nettoyage de ces dépôts [US6]
+
+## Utilisateur cible : 
+
+Une personne de confiance et sérieuse face au client du projet, qui aura la fonction de modérer l'application
+
+## Description : 
+
+Créer un groupe d'utilisateurs avec des droits de modération sur l'application
+
+Des lors que cet utilisateur est placé dans ce groupe, un nouveau switch nommé "modération" (voir maquette) dans l'onglet profil qui sera nommé "mode modération", lorsque l'utilisateur  l'active, il activera le mode modération.
+Ce mode ne permettra plus de publier des choses sur l'application, et les différents fonctionnalités sur les publications seront remplacée par des boutons de modération.
+
+Il y aura un boutons type "cloche notification" en haut de la page principale qui va répertorier les demandes de publications sur les dépôts sauvage, et sur les accomplissement collecte (suite US16) 
+
+Les boutons de modérations des publications et de sanction sur le profils seront décrite dans l'US17
+
+## Maquette 
+
+
+## Critère de validation
+
+* PréUS : Interface utilisateurs mis en place (USxx)
+* Nouveau groupe d'utilisateur : "moderateurs"
+* Toggle switch dans l'onglet profil si modérateur
+* Avoir des boutons de modération sur les publications des utilisateurs
+* Avoir des boutons de sanctions sur les profils des autres utilisateurs
+* Les déclaration de points nettoyé passent par une étape de validation par un modérateur
+
+## Cas a tester
+
+* Le modérateur active le mode modération et ne peux plus publier
+* L'utilisateur lambda n'a pas cette fonctionnalité dans son onglet profil
+* Le modérateur a la cloche notification
+* L'utilisateur lambda ne possède pas la cloche de notification
+
+## Estimation de temps:
+
+15h
 
 </details>
 
