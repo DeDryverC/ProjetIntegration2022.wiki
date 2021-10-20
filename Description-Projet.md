@@ -8,3 +8,5 @@ Elle se composera de 3 parties :
 * une partie réseau social permettant de faire des collectes groupées 
 
 Le tout récompensé par des points dépensables dans des magasins partenaires.
+
+# Maquette et schémas
