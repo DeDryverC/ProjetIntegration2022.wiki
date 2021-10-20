@@ -11,8 +11,8 @@ Le tout récompensé par des points dépensables dans des magasins partenaires.
 
 # Maquette et schémas
 ##  User Story 5
-
 ![US 5](https://trello.com/1/cards/617004649a5087487f8a87a4/attachments/61700482f569953361e3c64d/previews/61700483f569953361e3c684/download/PicsArt_09-30-11.09.16.jpg)
+
 
 ##  User Story 11
 
