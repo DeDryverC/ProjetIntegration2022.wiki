@@ -17,8 +17,7 @@
 
 # Backlog
 * [Les différents types d'utilisateurs](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Différents-types-d'utilisateurs)
-* [Liste des US](https://github.com/DeDryverC/ProjetIntegration2022/wiki/US-Ordonn%C3%A9es)
-* [Descriptions des US](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Backlog---User-Story)
+* [Liste et Descriptions des US](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Backlog---User-Story)
 
 # Intégration
 * [Aspects "Intégration" du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Aspect-Int%C3%A9gration-du-projet)
