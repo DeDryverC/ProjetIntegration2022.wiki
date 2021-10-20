@@ -13,7 +13,7 @@
 * [Description du client](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Client)
 * [Description des utilisateurs cibles](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Utilisateurs-cibles)
 * [Liste des réunions avec le client](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Liste-R%C3%A9unions-Client)
-* [Envies et avis du client (notes de réunions](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Notes-prises-avec-Client)
+* [Envies et avis du client (notes de réunions)](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Notes-prises-avec-Client)
 
 # Backlog
 * [Les différents types d'utilisateurs](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Différents-types-d'utilisateurs)
