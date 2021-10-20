@@ -13,6 +13,9 @@ En tant qu'utilisateur je veux avoir accès à la carte des dépôts sauvages d�
 ## Estimation de la durée:
 30h en comptant les taches techniques liées à cette US: création de l'application et de l'écran d'accueil
 
+## Etat d'avancement  
+L'user story est finie et validée
+
 </details>
 
 # US2 - En tant qu'utilisateur je veux pouvoir créer un compte
@@ -30,13 +33,19 @@ En tant qu'utilisateur je veux pouvoir créer un compte pour accéder à toutes 
 ## Estimation de la durée:
 10h
 
+## Etat d'avancement  
+L'user story est finie et validée
+
 </details>
 
 # US3 - En tant qu'utilisateur je veux pouvoir me connecter à mon compte
 <details>
 
-##Description:
+## Description:
 En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéder à mes informations, à mes points, aux fonctionnalités
+
+## Prérequis:
+* US2 En tant qu'utilisateur je veux pouvoir créer un compte
 
 ## Critères de validation:
 - L'user story sera validée lorsque l'utilisateur aura accès à l'interface de connexion dès son arrivée sur l'application
@@ -45,6 +54,9 @@ En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéde
 
 ## Estimation de la durée:
 5h
+
+## Etat d'avancement  
+L'user story est finie et doit être validée
 
 </details>
 
@@ -84,6 +96,9 @@ Si c'est un utilisateur non connecté, il sera redirigé vers une page de connex
 
 ## Estimation de la durée:
 30h
+
+## Etat d'avancement  
+L'user story est en cours
 
 </details>
 
@@ -209,14 +224,14 @@ Un utilisateur qui cherche a trier correctement ses produits méangers.
 Nous devrons mettre en place un nouvel onglet dans la navigation qui nous meneras sur une page de scan, ou il y aura un bouton "Scanner un produit" et lorsqu'on clique dessus, cela activera l'appareil photo qui détectera un code barre et l'analysera, afin d'avoir le numero de produit et a l'aide d'une base de donnée ( que l'on va créer dans une TT associée a cette US) qui renverra les différentes information sur le tri du produit en fonction de la région ou se trouve l'utilisateur . Il pourra fermer cette page d'information via un bouton situé en haut de la page, ce qui le mènera a la page de scan.
 
 ## Cas a tester :
-Si le numero produit ne correspond a aucun produit
-Si le produit n'est pas enregistrer dans notre API
+* Si le numero produit ne correspond a aucun produit
+* Si le produit n'est pas enregistrer dans notre API
 
 ## Critère de validation :
-Avoir une page de scan avec un bouton pour actionner l'appareil photo
-détection du code barre et envois de requêtes a la BDD
-Affichage du produit et de la manière de comment il doit être trié
-Avoir un bouton retour afin de scanner d'autre produits.
+* Avoir une page de scan avec un bouton pour actionner l'appareil photo
+* Détection du code barre et envois de requêtes a la BDD
+* Affichage du produit et de la manière de comment il doit être trié
+* Avoir un bouton retour afin de scanner d'autre produits.
 
 ## Estimation du temps :
 30h
@@ -224,6 +239,45 @@ Avoir un bouton retour afin de scanner d'autre produits.
 </details>
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
+<details>
+
+
+## Contexte : 
+
+Nous devrons mettre en place une fonctionnalité qui permet de scanner un ticket de transport afin de pouvoir gagner des points sur l'application
+
+## Prérequis : 
+
+* Avoir une Homepage de l'application.
+* Avoir une navigation.
+* Avoir un onglet Scan
+* Recevoir des points
+ 
+
+## Utilisateur cible: 
+
+Un utilisateur qui utilise ( ou veut utiliser ) les transports commun afin de réduire son empreinte carbone et pour gagner des points sur l'application
+
+## Description : 
+
+Nous devrons ajouter un nouveau bouton dans l'onglet "Scan" qui activera l'appareil photo afin de pouvoir scanner un ticket de transport en commun où l'authenticité sera vérifiée dans une autre US, et lorsque l'utilisateur aura scanner son ticket.
+
+Dès que son ticket sera scanné, l'appareil photo se désactivera et il arrivera sur une page ou il recevra des points, qui seront affiché au centre et il y aura un boutons en haut (gauche ou droite) qui lui permettra de revenir en arrière sur la page de scan.
+
+## Cas a tester :
+
+* Si le ticket est bien un ticket de transport.
+
+## Critère de validation :
+
+* Avoir un bouton dans l'onglet Scan
+* détection du ticket de transport
+* Réception des points
+* Bouton de retour en arrière
+
+## Estimation du temps : 
+
+10h
 
 </details>
 
