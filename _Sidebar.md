@@ -45,10 +45,10 @@
 * [Autres Tests](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Autres-tests)
 
 # Sécurité
-* [Aspects Sécurités au niveau su projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/S%C3%A9curit%C3%A9-du-projet)
+* [Aspects Sécurité au niveau du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/S%C3%A9curit%C3%A9-du-projet)
  
 # Devops
-* [Aspets Devops en rapport avec le projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Aspect-Devops-du-projet)
+* [Aspects DevOps en rapport avec le projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Aspect-Devops-du-projet)
 
 # GDPR
 * [Réflexions et mesures mises en place dans le contexte du GDPR](https://github.com/DeDryverC/ProjetIntegration2022/wiki/GDPR)
