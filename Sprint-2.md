@@ -6,3 +6,6 @@ Bien entendu si nous avons le temps pour travailler sur l'application et ses fon
 
 ## Daily Scrum
 Gaël Dieuzeide : Mercredi 20/10 : Avancée sur le refactoring du code et l'ajout de marqueurs venant d'une db
+
+##Retour de démo
+Les professeurs étaient décus que nous n'ayons pas d'US à montrer. Les interfaces tels que trello et github ont été correctement implémentées mais certaines US sont encore trop sommaires.<br> Ils espèrent un gros 3ème sprint avec un grand nombre d'US à montrer.
