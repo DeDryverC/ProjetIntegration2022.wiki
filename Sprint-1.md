@@ -1,3 +1,5 @@
+### Scrum Master: Andréas
+
 ## Sprint Planning
 Ce premier sprint planning s'est déroulé le 23 septembre vers 10h et à duré 1H.
 Lors de cette première réunion nous nous sommes mit d'accord sur les technologies que nous voulions utiliser pour ce projet et nous avons décidé d'utiliser le langage Kotlin, qui est le deuxième langage proposé sur Android Studio car il nous a paru plus destiné au développement d'applications et qu'il est concis.
