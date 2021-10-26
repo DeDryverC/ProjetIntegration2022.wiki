@@ -10,6 +10,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 # Base de données 
 * [Documentation officielle Firebase](https://firebase.google.com/docs/guides)
 * [Tutoriel Android Studio avec Firebase](https://www.youtube.com/watch?v=rfdQHOB3jCU)
+* [Avantages et caractéristiques de Firebase](https://blog.back4app.com/fr/les-10-principaux-avantages-de-firebase/)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
