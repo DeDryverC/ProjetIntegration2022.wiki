@@ -1,7 +1,16 @@
-# Sources en rapport avec Kotlin
+Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet (tutoriels, vidéos, articles, codes, etc.)
+# Développement de l'application (Kotlin)
 * [Avantage  et caractéristiques de Kotlin](https://www.claudebueno.com/logiciels/10-raisons-de-choisir-kotlin-pour-developper-vos-applications.htm)
 * [Tutoriel Kotlin par l'exemple pour débutants](https://www.youtube.com/watch?v=WlDzTh4WXek&ab_channel=Graven-D%C3%A9veloppement)
 * [Documentations sur les API et Kotlin](https://auth0.com/blog/developing-restful-apis-with-kotlin/)
 * [Documentation offcielle Kotlin](https://kotlinlang.org/docs/home.html)
 * [Documentation pour l'utilisation de google maps dans un projet Kotlin](https://codelabs.developers.google.com/codelabs/advanced-android-kotlin-training-maps/#0)
 * [Documentation sur l'authentification avec Kotlin](https://auth0.com/blog/get-started-with-android-authentication-using-kotlin-part-1/)
+
+# Base de données 
+
+# Partie "traitement de signal" du projet
+* [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
+
+# Git, Devops et outils utilisés dans le cadre du travail en équipe
+* [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
