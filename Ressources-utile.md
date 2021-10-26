@@ -8,6 +8,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Documentation sur l'authentification avec Kotlin](https://auth0.com/blog/get-started-with-android-authentication-using-kotlin-part-1/)
 
 # Base de données 
+* [Tutoriel Android Studio avec Firebase](https://www.youtube.com/watch?v=rfdQHOB3jCU)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
