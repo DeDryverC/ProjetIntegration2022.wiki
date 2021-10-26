@@ -62,7 +62,7 @@
 * [Installation du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Installation-du-projet)
 
 # Ressources
-* [Ressources utiles dans le cadre du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Ressources-utile)
+* [Ressources utiles dans le cadre du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Ressources-utiles)
 
 # Résumés personnels
 * [Avis et conclusion de chaque étudiant sur la projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/R%C3%A9sum%C3%A9s-personnels)
