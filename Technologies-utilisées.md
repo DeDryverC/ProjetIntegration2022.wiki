@@ -18,3 +18,5 @@ De plus, Kotlin est concis. Cela réduit considérablement la quantité de code 
 # Base de données
 ## Firebase
 Pour stocker nos données, nous avons décidé d'utiliser Firebase. Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application. Pour ce qui nous intéresse ici, il propose l'hébergement en temps réel de base de données en NoSQL.
+## Pourquoi avoir choisi cette solution ?
+* Il propose des bases de données fiables et étendues. En effet Firebase travaille sous l’aile de Google, c’est pourquoi il fournit de puissantes bases de données pour le développement d’applications web et mobiles.
