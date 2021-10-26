@@ -16,3 +16,5 @@ Kotlin est lui conçu uniquement dans ce but et sa programmation est moins lourd
 De plus, Kotlin est concis. Cela réduit considérablement la quantité de code passe-partout que l'on peut écrire tout le temps dans d’autres langages orientés objets comme Java.
 
 # Base de données
+## Firebase
+Pour stocker nos données, nous avons décidé d'utiliser Firebase. Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application. Pour ce qui nous intéresse ici, il propose l'hébergement en temps réel de base de données en NoSQL.
