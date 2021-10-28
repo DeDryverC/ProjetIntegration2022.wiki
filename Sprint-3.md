@@ -15,12 +15,13 @@ Bien entendu si nous avons le temps pour travailler sur l'application et ses fon
 
 Nous avons prévu un meeting supplémentaire jeudi des vacances de Toussins afin de revenir sur l’avancement du projet
 
-L’objectif est de continuer la bonne tenue du back log et la bonne utilisation des outils de gestion de projet. Dans l’objectif de ne plus se retrouver dans la situation du sprint 1 ou nous avons dût les refaire.
-Nous travaillons toujours sur les US 4 et 6 qui nous prennent plus de temps
+L’objectif est de continuer la bonne tenue du back log et la bonne utilisation des outils de gestion de projet. Dans l’objectif de ne plus se retrouver dans la situation du sprint 1 où nous avons dût les refaire par après et donc accumuler du retard.
+
+Nous travaillons toujours sur les US 4 et 6 qui nous prennent plus de temps que l'estimation initiale.
 
 D’un autre coté nous avons validé l’US 3 (connexion) et commencé l’US 8 qui consiste à scanner un ticket de transport
 
-Par rapport aux tâches techniques, nous avons finis l’implémentation de la base de données 
+Par rapport aux tâches techniques, nous avons finis l’implémentation de la base de données.
 
 ## Sprint meeting planning
 
