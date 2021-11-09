@@ -30,6 +30,7 @@ Par rapport aux tâches techniques, nous avons finis l’implémentation de la b
 * Avoir terminé US 4 sauf le style
 * Avoir fortement avancé sur l’US 6 dans le bût de l’avoir finie pour le jeudi 11 Novembre
 * US8 : fonction de scan d’un code barre fonctionnelle
+* US11 : commencer et bien avancer dans l'implémentation de la boutique de contreparties
 * Avoir tous fait au moins un merge, un commit et une review
 
 
