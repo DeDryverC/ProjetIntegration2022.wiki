@@ -10,7 +10,7 @@ Cet outils dispose de plusieurs certifications, tels que :
 Comme ils sont bien au fait que beaucoup d'organisation dépendent de leurs sécurité, ils ont mis en place beaucoup de rempart afin d'éviter le drame. Ils ont par exemple mis en place des programmes journaliers et hebdomadaires afin de scanner si il y a une vulnérabilité quelque part.
 De même que à tout les 6mois ils organisent des tests d'intrustion tiers, et à chaques nouvelle fonctionnalité, ils organisent des test d'intrusion end to end. Ils ont aussi mis en place en interne un programme de Whitehat qui va investiger afin de détecter une faille de sécurité et ainsi la corriger.
 
-Ils assurent aussi que les RGPD sont respectées et que les données des utilisateurs sont correctement collectées, Stocké et documenté (selon les termes de la RGPD)
+Ils assurent aussi que les RGPD sont respectées et que les données des utilisateurs sont correctement collectées, stockées et documentées (selon les termes de la RGPD)
 
 
 ### Firebase
