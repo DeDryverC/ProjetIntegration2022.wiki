@@ -13,6 +13,9 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Avantages et caractéristiques de Firebase](https://blog.back4app.com/fr/les-10-principaux-avantages-de-firebase/)
 * [Discussion sur forum à propos de Firebase](https://qastack.fr/dba/81349/what-are-the-advantages-and-disadvantages-of-firebase-for-a-database)
 
+# Test
+* https://www.petrikainulainen.net/programming/testing/running-kotlin-tests-with-gradle/
+
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
 
