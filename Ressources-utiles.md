@@ -18,6 +18,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
+* [Site "officiel" Yolo](https://pjreddie.com/darknet/yolo/)
 * [Vidéo "théorique" sur le réseau Yolo](https://www.youtube.com/watch?v=cXDzzefyGPs)
 * [Article 1 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/yolo.pdf)
 * [Article 2 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
