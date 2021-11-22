@@ -330,7 +330,7 @@ En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des c
 - L'User Story sera validée lorsque une page boutique permettant aux utilisateurs connectés de dépenser leurs points gagnés sera mise en place.
 - L'User Story sera validée lorsque les points de l'utilisateur seront visibles dans la page boutique.
 - L'User Story sera validée lorsque les lots seront présents et "achetables" dans la boutique des contreparties.
-- L'User Story sera validée lorsque la barre de navigation permettant à l'utilisateur d'accéder aux autres fonctionnalités de l'application sera présente sur la page des contreparties.
+- L'User Story sera validée lorsque le système de "panier" sera mis en place pour finaliser ses "achats".
 
 ## Tâches techniques liées à la User Story:
 - Mise en place de la db.
