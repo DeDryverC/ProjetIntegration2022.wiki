@@ -197,7 +197,7 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 * Mise en place d'une route dans l'API.
 
 ## Estimation de la durée:
-15h
+30h
 
 ## Maquette
 ### Emplacement US
