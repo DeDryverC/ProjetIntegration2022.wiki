@@ -27,7 +27,7 @@
 * [Sprint 2](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Sprint-2)
 * [Sprint 3](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Sprint-3)
 * [Sprint 4]()
-* [Sprint 5]()
+* [Sprint 5](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Sprint-5)
 
 # Technologies
 * [Technologies utilisées et justifications](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Technologies-utilis%C3%A9es)
