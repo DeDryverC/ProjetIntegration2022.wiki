@@ -6,6 +6,8 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Documentation offcielle Kotlin](https://kotlinlang.org/docs/home.html)
 * [Documentation pour l'utilisation de google maps dans un projet Kotlin](https://codelabs.developers.google.com/codelabs/advanced-android-kotlin-training-maps/#0)
 * [Documentation sur l'authentification avec Kotlin](https://auth0.com/blog/get-started-with-android-authentication-using-kotlin-part-1/)
+* [Build Gradle](https://developer.android.com/studio/build)
+
 
 # Base de données 
 * [Documentation officielle Firebase](https://firebase.google.com/docs/guides)
@@ -15,6 +17,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 
 # Test
 * [Rédaction de test unitaire et d'intégration de base](https://www.petrikainulainen.net/programming/testing/running-kotlin-tests-with-gradle/)
+* [Test depuis ligne de commande](https://developer.android.com/studio/build)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
