@@ -1,4 +1,4 @@
-## Sprint Meeting 1 21 octobre en présentiel
+## Sprint Meeting 1 : 21 octobre en présentiel
 
 Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de rattraper tout ce qui n'a pas été fait en terme de méthodologies de travail et de préparation du projet: 
  - priorité des user stories, 
@@ -11,7 +11,7 @@ Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de r
 
 Bien entendu si nous avons le temps pour travailler sur l'application et ses fonctionnalités elle même cela serait la situation optimale.
 
-## Sprint Meeting 2 jeudi 28 octobre sur Discord
+## Sprint Meeting 2 : jeudi 28 octobre sur Discord
 
 Nous avons prévu un meeting supplémentaire jeudi des vacances de Toussaint afin de revenir sur l’avancement du projet
 
