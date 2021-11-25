@@ -8,6 +8,7 @@ Nous avons somme revenu sur notre avancement sur les US personnelles: certaines 
 Nous avons aussi discuter du développement de la partie Signal du projet et complété certaines parties dans le wiki et dans le fichier excel d'avencement
 
 # Daily Scrum
+*Mercredi 24 novembre (vincent) : fin de la popup infoWindow et de la page de description + résolution de la tentative de merge problématique
 
 # Sprint review
 * Nous avons terminé la boutique et la gestion des collecte ce qui fait que nous avons validé 2 user story(US06 et US11). 
