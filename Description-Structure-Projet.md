@@ -1,5 +1,5 @@
 # Code
-Concernant le code du projet, nous respectons la structure d'un projet Kotlin habituel. <br>
+Concernant le code du projet, nous respectons la structure d'un projet Kotlin habituel, c'est à dire une structure de projet de base lors de la création d'un projet android. <br>
 Nous retrouvons différents dossiers tels que : 
 * Le fichier manifests, où nous retrouvons des informations relatives à notre application (permissions, icône d'application, nom d'application, ...
 * Le répertoire Java, où nous retrouvons tous les fichiers de code source de l'application ainsi que les codes de tests JUnit.
@@ -13,4 +13,7 @@ Nous retrouvons différents dossiers tels que :
         * style.xml: Ce fichier contient tous les style de votre application
 * Le fichier build.gradle(Project), utilisé pour définir toutes les dépendances et les configurations qui seront appliquées dans le projet.
 * Le fichier build.gradle(app), utilisé pour définir les configurations dans le module application.
+
+<br> 
+Tous ces fichiers sont nécessaires à la bonne réalisation du projet et doivent être correctement implémentés pour la bonne construction et exécution de ce projet.
 
