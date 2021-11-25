@@ -33,7 +33,7 @@ Nous n'utilisons pas de site internet, notre application ne possède pas de serv
 
 ## 2. Chiffrement des communications :
 
-Pour ce qui est du chiffrement des communication, nous communiquons avec 2 plateformes. La database et le service Auth0. Auth0 chiffre automatiquement ses communications, par le bias de JWT (JSON Web Token) qui sécurise la transmissions de donné chiffrés entre le package Auth0 et ses serveurs.
+Pour ce qui est du chiffrement des communication, nous communiquons avec 2 plateformes. La database et le service Auth0. Auth0 chiffre automatiquement ses communications, par le biais de JWT (JSON Web Token) qui sécurise la transmissions de donné chiffrés entre le package Auth0 et ses serveurs.
 Pour ce qui est de Firebase (notre DB) nous chiffrons les communications grace au protocole HTTPS, qui permet de sécuriser la transmissions de donnée entre le clientside et la database.
 
 ## 3. Hashage de mot de passe.
