@@ -26,7 +26,6 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Vidéo sur l'implémentation du réseau de neurones Yolo](https://www.youtube.com/watch?v=oQ0436IJUWc)
 * [Article 1 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/yolo.pdf)
 * [Article 2 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
-* [Kaggle](https://www.kaggle.com/)
 
 # Git, Devops et outils utilisés dans le cadre du travail en équipe
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
