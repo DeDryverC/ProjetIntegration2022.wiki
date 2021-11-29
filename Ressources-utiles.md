@@ -29,3 +29,4 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 
 # Git, Devops et outils utilisés dans le cadre du travail en équipe
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
+* [Git: création de branches](https://www.git-tower.com/learn/git/faq/create-branch)
