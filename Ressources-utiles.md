@@ -27,6 +27,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Article 1 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/yolo.pdf)
 * [Article 2 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
 * [Site "officiel" OpenCV](https://opencv.org/)
+* [Téléchargement OpenCV](https://github.com/opencv/opencv/releases/tag/3.4.5)
 
 # Git, Devops et outils utilisés dans le cadre du travail en équipe
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
