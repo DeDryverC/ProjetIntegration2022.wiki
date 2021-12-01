@@ -1,5 +1,5 @@
 
-Notre application respecte le RGPD sous plusieurs aspects
+Notre application respecte le RGPD sous plusieurs aspects :
 
 ## Localisation
 
