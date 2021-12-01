@@ -1,1 +1,24 @@
-A compléter
+# Réunion et démo du 28 Novembre 2021
+Personnes présentes : Le client et Vincent Brichant
+
+Avis du client : Le client est globalement satisfait de la démo réalisée et de l’avancement du projet 
+
+La réunion avec le client a permis de mettre en évidence certaines erreur de logique dans notre conception de l’application et a permis de préciser certaines fonctionnalités voulues ou encore manquantes concernant les US déjà réalisée ou en cours.
+
+
+* Changer le fait de mettre une collecte en favori par le fait de participer à la collecte car il n’y a pas de possibilité de s’inscrire et que mettre les collectes en favori n’a pas beaucoup de sens
+* Ajouter les dates aux collectes
+* Ajout de la possibilité de supprimer un dépôt
+* Ajout de la possibilité de modifier un dépôt
+* Une collecte concerne elle qu’un seul dépôt ?
+> * Si non il faut réfléchir à toutes les contraintes 
+> * Si oui simplifie la conception de l’application mais risque d’augmenter le nombre de collectes
+* Ajouter un état au collecte (ex : planifiée, fermée, finie en attente de validation et validée)
++(si 1dépôt=1collecte) faire des markers de couleur différente en fonction de ces états 
+* (si 1dépôt=1collecte) redirection sur le formulaire de création de collecte depuis la popup ou la page de description de dépôt
+* (si 1dépôt=1collecte et collecte déjà organisée sur le dépôt)ajouter un bouton pour se rajouter a la collecte sur le popup du dépôt
+* Ajouter une redirection depuis un dépôts vers la collecte organisée 
+* Masquer les collectes finies (validées par le modérateur)
+
+
+
