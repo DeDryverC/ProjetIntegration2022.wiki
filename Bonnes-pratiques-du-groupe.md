@@ -1,1 +1,0 @@
-Nous utilisons des Linters dans le workflow du Github, également dans la rédaction du code Android Studio agit déjà en tant que linter. 
