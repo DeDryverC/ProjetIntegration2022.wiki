@@ -1,9 +1,16 @@
+# Réunion et démo du 1 Novembre 2021
+Personnes présentes : Le client et l'ensemble du groupe
+
+Avis du client : Le client est globalement satisfait de l'ensemble de nos idées mais était déçue du manque d'avancement dans la réalisation du projet.
+
+La réunion avec le client nous a permis de mieux imaginer certains aspects de notre projet, certaines parties que nous ne savions comment imaginer sont à présent beaucoup plus claires dans nos têtes.
+
 # Réunion et démo du 28 Novembre 2021
 Personnes présentes : Le client et Vincent Brichant
 
 Avis du client : Le client est globalement satisfait de la démo réalisée et de l’avancement du projet 
 
-La réunion avec le client a permis de mettre en évidence certaines erreur de logique dans notre conception de l’application et a permis de préciser certaines fonctionnalités voulues ou encore manquantes concernant les US déjà réalisée ou en cours.
+La réunion avec le client a permis de mettre en évidence certaines erreurs de logique dans notre conception de l’application et a permis de préciser certaines fonctionnalités voulues ou encore manquantes concernant les US déjà réalisée ou en cours.
 
 
 * Changer le fait de mettre une collecte en favori par le fait de participer à la collecte car il n’y a pas de possibilité de s’inscrire et que mettre les collectes en favori n’a pas beaucoup de sens
