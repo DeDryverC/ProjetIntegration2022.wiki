@@ -1,1 +1,3 @@
-Réunion 1: 28 Novembre 2021
+# Liste des réunions avec le client
+* Réunion 1 : 1 Novembre 2021
+* Réunion 2 : 28 Novembre 2021
