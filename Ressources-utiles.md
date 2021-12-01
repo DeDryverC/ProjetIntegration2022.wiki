@@ -18,6 +18,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 # Test
 * [Rédaction de test unitaire et d'intégration de base](https://www.petrikainulainen.net/programming/testing/running-kotlin-tests-with-gradle/)
 * [Test depuis ligne de commande](https://developer.android.com/studio/build)
+* [Playlist vidéos sur le testing Android](https://www.youtube.com/playlist?list=PLQkwcJG4YTCSYJ13G4kVIJ10X5zisB2Lq)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
