@@ -1,15 +1,6 @@
 # Développement de l'application
 ## Kotlin
 Pour l'élaboration de notre application, nous avons choisi Kotlin. Kotlin est un language de programmation créé par JetBrains et dédié au développement d'application android.
-## Android studio
-Pour programmer, nous utilisons l'environnement de développement Android Studio car il est très complet, propose beaucoup d'outils facilitant le développement et est totalement dédié aux développements Android.<br>
-Etant également un éditeur de code Android très répandu, une multitude de documentations est trouvable sur internet et sur youtube, nous facilitant ainsi l'apprentissage de ce nouveau langage.<br>
-L'un des outils les plus pratiques sur Android Studio est l'aspect visuel des fichiers xml, en effet voici l'aperçu de ces fichiers dans Android Studio :
- 
-![image](https://user-images.githubusercontent.com/49406566/144391362-c0633415-64a5-4470-8f52-081600bbedfa.png)
-
-En déplaçant les différents composants de la page, des nouvelles contraintes vont apparaitre en direct dans le code de ces composants, ce qui est très pratique pour avoir une idée claire et rapide de l'aperçu global de la page.
-
 ## Pourquoi ce choix de language ?
 * Kotlin est un langage de programmation à typage statique. Cela signifie que le type de chaque variable et expression est connu au moment de la compilation. L’avantage du typage statique est que le compilateur peut valider les appels de méthodes et l’accès aux propriétés sur les objets lors de la compilation, et éviter ainsi de nombreux bugs anodins qui risqueraient autrement de se produire au moment de l’exécution.
 * Ce language est de plus en plus populaire dans le monde de la programmation, nous trouvions donc intéressent de se pencher dessus.
@@ -25,6 +16,15 @@ De plus, Kotlin est concis. Cela réduit considérablement la quantité de code 
 C'est aussi entre autre le language de programmation recommandée par Google pour du développement mobile.
 
 Exemple d'application sous kotlin : Netflix, Trello, Twitter, Reddit..
+## Android studio
+Pour programmer, nous utilisons l'environnement de développement Android Studio car il est très complet, propose beaucoup d'outils facilitant le développement et est totalement dédié aux développements Android.<br>
+Etant également un éditeur de code Android très répandu, une multitude de documentations est trouvable sur internet et sur youtube, nous facilitant ainsi l'apprentissage de ce nouveau langage.<br>
+L'un des outils les plus pratiques sur Android Studio est l'aspect visuel des fichiers xml, en effet voici l'aperçu de ces fichiers dans Android Studio :
+ 
+![image](https://user-images.githubusercontent.com/49406566/144391362-c0633415-64a5-4470-8f52-081600bbedfa.png)
+
+En déplaçant les différents composants de la page, des nouvelles contraintes vont apparaitre en direct dans le code de ces composants, ce qui est très pratique pour avoir une idée claire et rapide de l'aperçu global de la page.
+
 # Base de données
 ## Firebase
 Pour stocker nos données, nous avons décidé d'utiliser Firebase. Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application. Pour ce qui nous intéresse ici, il propose l'hébergement en temps réel de base de données en NoSQL.
