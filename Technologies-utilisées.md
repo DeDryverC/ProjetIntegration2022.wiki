@@ -2,7 +2,14 @@
 ## Kotlin
 Pour l'élaboration de notre application, nous avons choisi Kotlin. Kotlin est un language de programmation créé par JetBrains et dédié au développement d'application android.
 ## Android studio
-Pour programmer, nous utilisons l'environnement de développement Android Studio car il est très complet, propose beaucoup d'outils facilitant le développement et est totalement dédié aux développements Android.
+Pour programmer, nous utilisons l'environnement de développement Android Studio car il est très complet, propose beaucoup d'outils facilitant le développement et est totalement dédié aux développements Android.<br>
+Etant également un éditeur de code Android très répandu, une multitude de documentations est trouvable sur internet et sur youtube, nous facilitant ainsi l'apprentissage de ce nouveau langage.<br>
+L'un des outils les plus pratiques sur Android Studio est l'aspect visuel des fichiers xml, en effet voici l'aperçu de ces fichiers dans Android Studio :
+ 
+![image](https://user-images.githubusercontent.com/49406566/144391362-c0633415-64a5-4470-8f52-081600bbedfa.png)
+
+En déplaçant les différents composants de la page, des nouvelles contraintes vont apparaitre en direct dans le code de ces composants, ce qui est très pratique pour avoir une idée claire et rapide de l'aperçu global de la page.
+
 ## Pourquoi ce choix de language ?
 * Kotlin est un langage de programmation à typage statique. Cela signifie que le type de chaque variable et expression est connu au moment de la compilation. L’avantage du typage statique est que le compilateur peut valider les appels de méthodes et l’accès aux propriétés sur les objets lors de la compilation, et éviter ainsi de nombreux bugs anodins qui risqueraient autrement de se produire au moment de l’exécution.
 * Ce language est de plus en plus populaire dans le monde de la programmation, nous trouvions donc intéressent de se pencher dessus.
@@ -24,3 +31,9 @@ Pour stocker nos données, nous avons décidé d'utiliser Firebase. Firebase est
 ## Pourquoi avoir choisi cette solution ?
 * Il propose des bases de données fiables et étendues. En effet Firebase travaille sous l’aile de Google, c’est pourquoi il fournit de puissantes bases de données pour le développement d’applications web et mobiles.
 * Stocké dans le cloud donc facilement accessible partout.
+* Les différents type de base de données dans Firebase rend son utilisation disponible à de multiple domaines que ce soit : 
+> * Pour un stockage en temps réel grâce au Realtime Database,
+> * Pour un stockage plus classique mais tout aussi fonctionnel avec Firestore Database,
+> * Pour un stockage d'images avec les Storages
+
+Tous ces différents type de base de données sont, bien évidemment, soumis à la sécurité fiable proposée par Firebase.
