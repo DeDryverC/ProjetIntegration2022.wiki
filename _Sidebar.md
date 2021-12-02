@@ -33,7 +33,7 @@
 
 # Architecture et Schémas
 * [Architecture globale du projet](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Structure-Projet)
-* [Bonnes pratiques / Linter](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Bonnes-pratiques-du-groupe)
+* [Bonnes pratiques / Linter](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Bonnes-pratiques-et-Linter-du-groupe)
 * [Structure du backend](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Structure-Backend)
 * [Structure de la DB](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Structure-DB)
 * [Présentation de l'API](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-API)
