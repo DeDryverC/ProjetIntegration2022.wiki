@@ -7,6 +7,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Documentation pour l'utilisation de google maps dans un projet Kotlin](https://codelabs.developers.google.com/codelabs/advanced-android-kotlin-training-maps/#0)
 * [Documentation sur l'authentification avec Kotlin](https://auth0.com/blog/get-started-with-android-authentication-using-kotlin-part-1/)
 * [Build Gradle](https://developer.android.com/studio/build)
+* [Playlist Tuto Kotlin](https://www.youtube.com/watch?v=F5u0WNozaWg&ab_channel=NadimGouia)
 
 
 # Base de données 
@@ -19,6 +20,8 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Rédaction de test unitaire et d'intégration de base](https://www.petrikainulainen.net/programming/testing/running-kotlin-tests-with-gradle/)
 * [Test depuis ligne de commande](https://developer.android.com/studio/build)
 * [Playlist vidéos sur le testing Android](https://www.youtube.com/playlist?list=PLQkwcJG4YTCSYJ13G4kVIJ10X5zisB2Lq)
+* [Tests Kotlin Tech Blog](https://tech-blog.lectra.com/article/771-tester-en-kotlin)
+* [Démonstration Tests Kotlin](https://www.youtube.com/watch?v=_k33pMpXthE&ab_channel=MontpellierTechHub)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
