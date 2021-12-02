@@ -32,6 +32,8 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Article 1 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/yolo.pdf)
 * [Article 2 sur le fonctionnement "théorique" de Yolo](https://pjreddie.com/media/files/papers/YOLOv3.pdf)
 * [Github Yolo avec nouveau Dataset](https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects)
+* [Roboflow](https://app.roboflow.com/)
+* [Tuto YoloV5 + Roboflow Youtube](https://www.youtube.com/watch?v=x0ThXHbtqCQ)
 
 # Git, Devops, Workflow et outils utilisés dans le cadre du travail en équipe et de l'automatisation
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
