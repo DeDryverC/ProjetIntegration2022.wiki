@@ -281,27 +281,6 @@ Dès que son ticket sera scanné, l'appareil photo se désactivera et il arriver
 
 </details>
 
-# US9 - [En tant que modérateur je veux pouvoir valider ou refuser l'accomplissement d'une collecte]
-
-<details>
-
-## Description 
-
-En tant que modérateur il faut que je puisse contrôler les validation de collecte de déchet afin d'éviter que des utilisateurs malveillants puissent contourner le système et profiter de compensation sans avoir fait la collecte 
-
-## Critère d'acceptation 
-
-- L' US sera considérée comme valide lorsque le modérateur recevra la liste entière des nouvelles demande de validation
-- L' US sera considérée comme valide lorsque le modérateur pourra valider ou refuser une colecte
-
-## Test a réaliser
-
-- La collecte est validée
-- La collecte est refusée
-- Une nouvelle demande de collecte est bien reçue par le modérateur
-
-</details>
-
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
@@ -407,10 +386,6 @@ Nous devrons ajouter dans le menu d'inscription et de connexion, plusieurs bouto
 
 </details
 
-
-# US15 - En tant que modérateur, j'aimerais avoir une liste des notifications de modération afin de pouvoir y accéder rapidement.
-
-# US16 - En tant que modérateur, j'aimerais disposer de boutons de modération afin de supprimer / sanctionner du contenu inapproprié.
 
 
 
