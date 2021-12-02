@@ -1,6 +1,6 @@
 
 # Sprint meeting planning
-*Dimanche 21 novembre : nous avions prévu une réunion afin de pouvoir discuter tous ensemble du projet et de son avancement 
+* Dimanche 21 novembre : nous avions prévu une réunion afin de pouvoir discuter tous ensemble du projet et de son avancement 
 # Sprint meeting
 ## Réunion sur Discord du dimanche 21 Novembre
 Nous avons somme revenu sur notre avancement sur les US personnelles: certaines seront terminées à la fin du sprint (06+11) d'autres n'avance pas suffisamment et nécessite une travail quotidien plus important(04 et 08). 
