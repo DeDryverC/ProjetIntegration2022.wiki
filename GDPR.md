@@ -13,5 +13,3 @@ Les informations des comptes seront gardées uniquement à des fins de bon fonct
 
 ## Sécurité des données
 Nous aurons une personne qui se chargera de la sécurité des données en temps réel et nous aurons mit en place plusieurs solutions de sécurité afin d'éviter que les données des utilisateurs soient interceptées par des personnes mal intentionnées.
-
-## Documentation des informations stockées dans la db
