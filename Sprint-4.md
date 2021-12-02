@@ -1,11 +1,16 @@
 
 # Sprint meeting planning
 * Dimanche 21 novembre : nous avions prévu une réunion afin de pouvoir discuter tous ensemble du projet et de son avancement 
+* Mercredi 1er Décembre : nous avions prévu une réunion afin de pouvoir discuter de l'avancement global du projet et essentiellement de la partie traitement de signal, afin de nous dispatcher les différentes tâches.
+
 # Sprint meeting
 ## Réunion sur Discord du dimanche 21 Novembre
-Nous avons somme revenu sur notre avancement sur les US personnelles: certaines seront terminées à la fin du sprint (06+11) d'autres n'avance pas suffisamment et nécessite une travail quotidien plus important(04 et 08). 
+Nous somme revenus sur notre avancement sur les US personnelles: certaines seront terminées à la fin du sprint (06+11) d'autres n'avancent pas suffisamment et nécessite une travail quotidien plus important(04 et 08). 
 
-Nous avons aussi discuter du développement de la partie Signal du projet et complété certaines parties dans le wiki et dans le fichier excel d'avencement
+Nous avons aussi discuter du développement de la partie Signal du projet et complété certaines parties dans le wiki et dans le fichier Excel d'avancement.
+
+## Réunion sur Discord du mardi 1er décembre
+Nous sommes revenus sur les différents points plus techniques concernant la partie traitement de signal.
 
 # Daily Scrum
 *Mercredi 24 novembre (vincent) : fin de la popup infoWindow et de la page de description + résolution de la tentative de merge problématique
