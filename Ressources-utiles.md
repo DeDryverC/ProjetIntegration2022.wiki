@@ -22,6 +22,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Playlist vidéos sur le testing Android](https://www.youtube.com/playlist?list=PLQkwcJG4YTCSYJ13G4kVIJ10X5zisB2Lq)
 * [Tests Kotlin Tech Blog](https://tech-blog.lectra.com/article/771-tester-en-kotlin)
 * [Démonstration Tests Kotlin](https://www.youtube.com/watch?v=_k33pMpXthE&ab_channel=MontpellierTechHub)
+* [Exemple Tests Vidéo Youtube](https://www.youtube.com/watch?v=W0ag98EDhGc&ab_channel=PhilippLackner)
 
 # Partie "traitement de signal" du projet
 * [Python et openCV](https://www.framboise314.fr/i-a-realisez-un-systeme-de-reconnaissance-dobjets-avec-raspberry-pi/)
