@@ -7,7 +7,6 @@
 
 # Projet
 * [Description et maquettes/schémas](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Projet)
-* [Contraintes](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Contraintes)
 
 # Client
 * [Description du client](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Client)
