@@ -43,7 +43,3 @@ Comme nous utilisons Auth0 qui nous permet d'éviter la gestion de compte et de 
 ## 4 RGPD
 
 Voir section RGPD
-
-## 5 Database
-
-...
