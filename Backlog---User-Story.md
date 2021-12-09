@@ -398,6 +398,11 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
 ❎ 
+<details>
+Nous allons devoir mettre en place un système de notifications, activable et désactivable a n'importe quel moment *via l'application ou via le système de l'appareil*, afin de pouvoir prévenir l'utilisateur l'apparition de nouveau point de dépôt sauvage de déchets proche de lui ( dans un rayons de 15km) a partir de sa dernière localisation. Lors de l'activation de cette notifications, l'utilisateur devra être d'accord que l'application se souvienne de sa dernière position afin que le dépôt sera proche de chez lui ou de la ou il a utilisé pour la dernière fois l'application, et comme cela la localisation n'aura pas besoin d'être active tout le temps.
+Lors de l'activation de cette notification, l'utilisateur sera mis au courant dès que quelqu'un poste un nouveau déchet sauvage proche de sa dernière localisation (dans un périmètre de 15km).
+Ce On/Off de notification sera dans les paramètres dans l'onglet "Profil".
+</details>
 # US14 - En tant qu'utilisateur je veux pouvoir m'inscrire via les réseaux sociaux
 ⏺️❎ 
 <details>
