@@ -1,9 +1,11 @@
-mais 
+
 # Sprint meeting planning
-* Dimanche 5 réunion en équipe pour mettre en commun les dataset du projet d'intégration
-* Mercredi 8 réunion en équipe afin de finaliser la partie signal du projet
+* Dimanche 5 
+* Mercredi 8
 
 # Sprint meeting
+* Dimanche 5 réunion en équipe pour mettre en commun les dataset du projet d'intégration. Nous avons aussi discuté et partager les sources que nous avions par rapport au code en python que nous devrons implémenter pour utiliser nos dataset
+* Mercredi 8 réunion en équipe afin de finaliser la partie signal du projet et terminer l'implémentation du code python 
 
 # Daily Scrum
 
@@ -12,6 +14,7 @@ mais
 * Les dépots doivent être initialisé avec l'utilisateur qui les a créé pour pouvoir les supprimer
 * modération de la création de dépot en limitant le nombre de création et en les affichant sur la map que lorsqu'il sont validé par un modérateur
 * fixer le nombre de point gagné lors s'une action citoyenne 
+* faire une réunion avec le client pour lui montrer l'avancement du projet 
 
 
 # Sprint rétrospective
