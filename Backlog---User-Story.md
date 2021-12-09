@@ -7,8 +7,8 @@
 
 
 
-# US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil
-
+# US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil 
+🅾️
 <details>
 
 ## Description: 
@@ -28,7 +28,7 @@ L'user story est finie et validée
 </details>
 
 # US2 - En tant qu'utilisateur je veux pouvoir créer un compte
-
+♒
 <details>
 
 ## Description:
@@ -48,6 +48,7 @@ L'user story est finie et validée
 </details>
 
 # US3 - En tant qu'utilisateur je veux pouvoir me connecter à mon compte
+♒
 <details>
 
 ## Description:
@@ -55,7 +56,7 @@ En tant qu'utilisateur je veux pouvoir me connecter à mon compte afin d'accéde
 
 ## Prérequis:
 * US2 En tant qu'utilisateur je veux pouvoir créer un compte
-
+♒
 ## Critères de validation:
 - L'user story sera validée lorsque l'utilisateur aura accès à l'interface de connexion dès son arrivée sur l'application
 - L'user story sera validée lorsque l'utilisateur aura accès à l'interface de connexion lorsqu'il voudra accéder à une fonctionnalité
@@ -70,7 +71,7 @@ L'user story est finie et doit être validée
 </details>
 
 # US4 - En tant qu'utilisateur je veux pouvoir signaler un dépôts sauvage afin qu'il puisse être ramassé par d'autres utilisateurs
-
+🅾️
 
 <details>
 
@@ -112,7 +113,7 @@ L'user story est en cours
 </details>
 
 # US5 - En tant qu'administrateur je veux avoir une interface de modération des photos de dépôts afin d'éviter les utilisateurs nuisibles
-
+⏺️
 <details>
 
 [TRELLO - US5](https://trello.com/c/WQW5jHbS)
@@ -172,7 +173,7 @@ Les boutons de modérations des publications et de sanction sur le profils seron
 </details>
 
 # US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
-
+✴️
 <details>
 
 ## Description:<br>
@@ -218,7 +219,7 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 
 
 # US7 - En tant qu'utilisateur je veux pouvoir scanner un déchet pour savoir dans quelle poubelle le mettre en fonction des règle de tris de la régions
-
+♒
 <details>
 
 Nous devrons mettre en place une fonctionnalité qui permet de scanner un produit de la vie courante grâce a son code barre, dans le même type que l'application Yuka, mais ici ce serait pour savoir comment bien trier ce déchet afin d'optimiser le recyclage.
@@ -249,7 +250,7 @@ Nous devrons mettre en place un nouvel onglet dans la navigation qui nous menera
 
 # US8 - En tant qu'utilisateur je veux pouvoir scanner mon ticket de transports pour gagner des points
 <details>
-
+♒
 
 ## Contexte : 
 
@@ -292,7 +293,7 @@ Dès que son ticket sera scanné, l'appareil photo se désactivera et il arriver
 
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
-
+✴️
 <details>
 
 ## Description :
@@ -325,7 +326,7 @@ En tant qu'utilisateur connecté, j'aimerais pouvoir récolter des points lorsqu
 </details>
 
 # US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
-
+✴️
 <details>
 
 ## Description :
@@ -360,7 +361,7 @@ En tant qu'utilisateur connecté je veux pouvoir dépenser mes points dans des c
 </details>
 
 # US12 - En tant qu'utilisateur connecté je veux avoir un historique de mes actions citoyennes
-
+⏺️
 <details>
 
 ## Description
@@ -396,9 +397,9 @@ Il y a un onglet "Historique" dans l'application, qui permet à l'utilisateur co
 </details>
 
 # US13 - En tant qu'utilisateur je veux pouvoir recevoir des notifications pour les dépôts proches
-
+❎ 
 # US14 - En tant qu'utilisateur je veux pouvoir m'inscrire via les réseaux sociaux
-
+⏺️❎ 
 <details>
 
 ## Contexte :
