@@ -1,9 +1,9 @@
 ## Importance des US:
-🅾️<br> <br>
-✴️<br> <br>
-♒<br> <br>
-⏺️<br> <br>
-❎<br> <br>
+🅾️ Très importante<br> <br>
+✴️ Importante <br> <br>
+♒ Très intéressante à implémenter<br> <br>
+⏺️ Intéressante à implémenter<br> <br>
+❎ US "bonus" <br> <br>
 
 
 
