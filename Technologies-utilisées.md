@@ -25,6 +25,18 @@ L'un des outils les plus pratiques sur Android Studio est l'aspect visuel des fi
 
 En déplaçant les différents composants de la page, des nouvelles contraintes vont apparaitre en direct dans le code de ces composants, ce qui est très pratique pour avoir une idée claire et rapide de l'aperçu global de la page.
 
+## Tableau comparatif 
+
+| Attributs     | Java          |Kotlin        |React        |
+| ------------- | ------------- |--------------|----------------|
+| Performances  | Hautes        |Très Haute    |Haute|
+| Supporte Android3  | En partie  |Complètement |Pas du tout|
+| Qualité du code  | Lourd |Optimisé |Optimisé|
+| Sécurité des applications  | Bonne |Excellente |Excellente   |
+| Ouverture vers le marché  | Vieillissant  |Technologie montante |Surtout orienté Web      |
+| Orienté Object  | Peut le faire |Langage purement OO |Peut le faire|
+|<b>Meilleur cas d'utilisation</b>       |<b>Application à modifier</b> |<b>Application Android Pure</b>        |<b>Application + Interface Web</b>|
+
 # Base de données
 ## Firebase
 Pour stocker nos données, nous avons décidé d'utiliser Firebase. Firebase est un ensemble de services d'hébergement pour n'importe quel type d'application. Pour ce qui nous intéresse ici, il propose l'hébergement en temps réel de base de données en NoSQL.
