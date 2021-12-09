@@ -26,3 +26,4 @@ Google Collab et TensorBoard nous ont permis de visualiser l'amélioration de no
 
 
 Voici le lien vers le rapport de notre projet de traitement de signal : 
+[Rapport Traitement de Signal](https://github.com/DeDryverC/ProjetIntegration2022/blob/main/Rapport%20Projet%20de%20Signal.pdf)
