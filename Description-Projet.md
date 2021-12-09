@@ -1,13 +1,19 @@
 # Description textuelle 
 
-Pour notre projet nous allons réaliser une application mobile visant a faire une action citoyenne de collecte de dépôts de déchets sauvages.
+Dans le cadre de notre projet d'intégration, nous allons réaliser une application mobile sous le langage Kotlin visant a faire une action citoyenne de collecte de dépôts de déchets sauvages.
 
-Elle se composera de 3 parties :
-* une fonction permettant de signaler un dépôt sauvage avec la localisation et une possibilité de mettre une photo
+Elle se composera de 4 parties principale :
+* une fonction permettant de signaler un dépôt sauvage avec la localisation et une possibilité de mettre une photo ainsi qu'une légère description.
 * une carte reprenant tous les dépôts sauvages répertoriés
-* une partie réseau social permettant de faire des collectes groupées 
+* une fonction de scan de ticket de transport en commun
+* une fonction de détection via du machine learning de fruit a mettre (ou pas) dans un compost, (et faire la même chose avec les déchets par rapport au tri).
 
-Le tout récompensé par des points dépensables dans des magasins partenaires.
+Les utilisateurs devront se connecter via la plateforme Auth0 pour avoir accès a l'application.
+
+Chaque action pour l'environnement sera récompensé, via un système de points que nous allons recevoir uniquement sur l'application. Plus les actions sont importante pour l'environnement, plus les récompenses seront grande. C'est a dire qu'une personne qui nettoie un point de dépôt sauvage de déchets, gagnera plus de point qu'une personne qui utilise les transport en commun. Les points que l'on va cumuler sur l'application seront échangeable contre des cadeaux sur la boutique de l'application (cela fonctionnerait via des sponsor qui permettrons de récompenser les actions pour l'environnement).
+
+Les utilisateurs seront protégés et aussi modérée par des modérateurs qui agirons contre les publications hors sujet, ainsi que les utilisateur malveillant qui pourrait profiter du système.
+
 
 # Maquette et schémas
 ##  User Story 5
