@@ -34,6 +34,11 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Github Yolo avec nouveau Dataset](https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects)
 * [Roboflow](https://app.roboflow.com/)
 * [Tuto YoloV5 + Roboflow Youtube](https://www.youtube.com/watch?v=x0ThXHbtqCQ)
+* [Github Yolov5](https://github.com/ultralytics/yolov5)
+* [Google collab entrainement modèles](https://colab.research.google.com/github/roboflow-ai/yolov5-custom-training-tutorial/blob/main/yolov5-custom-training.ipynb#scrollTo=7iiObB2WCMh6)
+* [Tutoriel vidéos yolov5 + roboflow](https://www.youtube.com/watch?v=x0ThXHbtqCQ&t=570s)
+* [Tuto vidéo roboflow](https://www.youtube.com/watch?v=VDqsK3FDIsQ&t=522s)
+
 
 # Git, Devops, Workflow et outils utilisés dans le cadre du travail en équipe et de l'automatisation
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
