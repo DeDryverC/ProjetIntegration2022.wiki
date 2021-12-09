@@ -1,3 +1,12 @@
+## Importance des US:
+🅾️<br> <br>
+✴️<br> <br>
+♒<br> <br>
+⏺️<br> <br>
+❎<br> <br>
+
+
+
 # US1 - En tant qu'utilisateur je veux accéder à la localisation sur la carte depuis l'écran d'accueil
 
 <details>
