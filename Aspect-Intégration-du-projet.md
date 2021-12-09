@@ -26,4 +26,3 @@ Google Collab et TensorBoard nous ont permis de visualiser l'amélioration de no
 
 
 Voici le lien vers le rapport de notre projet de traitement de signal : 
-[Rapport Traitement de Signal](file:///C:/Users/scham/OneDrive%20-%20EPHEC%20asbl/BAC3/Q1/Signal%20Pratique/Projet/Rapport%20Projet%20de%20Signal.pdf)
