@@ -47,7 +47,7 @@ Par rapport aux tâches techniques, nous avons finis l’implémentation de la b
 * Bon démarrage de nos US personnelles
 * Wiki bien complété par rapport aux sprints précédents
 
-## Sprint Retrospective (Resp. Gael)
+## Sprint Retrospective (Resp. Cédric)
 
 * Continuer à bien avancer dans toutes les US que nous nous sommes fixés
 * Se documenter sur l'aspect traitement de signal du projet et proposer une solution
