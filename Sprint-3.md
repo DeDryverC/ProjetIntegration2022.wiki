@@ -1,4 +1,4 @@
-## Sprint Meeting 1 : 21 octobre en présentiel
+## Sprint Meeting 1 : 21 octobre en présentiel (Resp. Arthur)
 
 Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de rattraper tout ce qui n'a pas été fait en terme de méthodologies de travail et de préparation du projet: 
  - priorité des user stories, 
@@ -11,7 +11,7 @@ Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de r
 
 Bien entendu si nous avons le temps pour travailler sur l'application et ses fonctionnalités elle même cela serait la situation optimale.
 
-## Sprint Meeting 2 : jeudi 28 octobre sur Discord
+## Sprint Meeting 2 : jeudi 28 octobre sur Discord (Resp. Andréas)
 
 Nous avons prévu un meeting supplémentaire jeudi des vacances de Toussaint afin de revenir sur l’avancement du projet
 
@@ -23,7 +23,7 @@ D’un autre coté nous avons validé l’US 3 (connexion) et commencé l’US 8
 
 Par rapport aux tâches techniques, nous avons finis l’implémentation de la base de données.
 
-## Sprint meeting planning
+## Sprint meeting planning (Resp. Louis)
 
 ### Objectif pour le jeudi 4 Novembre 
 
@@ -40,14 +40,14 @@ Par rapport aux tâches techniques, nous avons finis l’implémentation de la b
 * US8 : Récupération des données lors d'un scan 
 * Réussir à faire un pull request et merge une branche.
 
-## Sprint Review
+## Sprint Review (Resp. Vincent)
 
 * Bonne avancée dans l'apprentissage du langage Kotlin
 * Bonne communication pour l'ensemble du sprint
 * Bon démarrage de nos US personnelles
 * Wiki bien complété par rapport aux sprints précédents
 
-## Sprint Retrospective
+## Sprint Retrospective (Resp. Gael)
 
 * Continuer à bien avancer dans toutes les US que nous nous sommes fixés
 * Se documenter sur l'aspect traitement de signal du projet et proposer une solution
