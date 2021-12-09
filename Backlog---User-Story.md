@@ -403,6 +403,7 @@ Nous allons devoir mettre en place un système de notifications, activable et d�
 Lors de l'activation de cette notification, l'utilisateur sera mis au courant dès que quelqu'un poste un nouveau déchet sauvage proche de sa dernière localisation (dans un périmètre de 15km).
 Ce On/Off de notification sera dans les paramètres dans l'onglet "Profil".
 </details>
+
 # US14 - En tant qu'utilisateur je veux pouvoir m'inscrire via les réseaux sociaux
 ⏺️❎ 
 <details>
