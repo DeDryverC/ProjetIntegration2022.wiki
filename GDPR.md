@@ -13,3 +13,7 @@ Les informations des comptes seront gardées uniquement à des fins de bon fonct
 
 ## Sécurité des données
 Nous aurons une personne qui se chargera de la sécurité des données en temps réel et nous aurons mit en place plusieurs solutions de sécurité afin d'éviter que les données des utilisateurs soient interceptées par des personnes mal intentionnées.
+
+
+## Solutions mises en place
+Nous allons faire une section dans l'application où l'utilisateur aura accès à toutes les informations concernant le stockage de ses données ainsi que la sécurité liée à celles-ci. L'utilisateur pourra ensuite contacter les administrateurs si un point ne lui plait pas ou si il souhaite effacer ses données de notre base de données.
