@@ -284,8 +284,36 @@ Dès que son ticket sera scanné, l'appareil photo se désactivera et il arriver
 
 # US10 - En tant qu'utilisateur je veux recevoir des points après chaque acte citoyen
 
-</details>
+<details>
 
+## Description :
+
+En tant qu'utilisateur connecté, j'aimerais pouvoir récolter des points lorsque j'entreprends des actions citoyenne. Ces points s'afficheront directement dans l'interface utilisateur.Le but de ces points sera d'acquérir des contreparties (US11)
+
+## Technical tasks:
+
+- Mettre en place un système de point par utilisateur (à compléter)
+- Chaque action remporte le même nombre de points (20)
+- Implémentation de la DB crée en US5
+- recevoir des points lors de la validation d'une action citoyenne
+- afficher les points dans l'onglet profil utilisateur 
+
+## Cas d'utilisation :
+
+- L'utilisateur est connecté et tout fonctionne
+- L'utilisateur est connecté mais le montant ne se change pas
+- L'utilisateur n'est pas connecté et ne peut pas recevoir de points
+- Autres cas de figures 
+
+## Conditions de validations :
+------------
+- Les points s'affichent à chaque actions validées
+- L'interface affiche en temps réel le nombre de point de l'utilisateur connecté
+
+## Estimation:
+
+10h
+</details>
 
 # US11 - En tant qu'utilisateur je veux pouvoir dépenser mes points dans des contreparties.
 
