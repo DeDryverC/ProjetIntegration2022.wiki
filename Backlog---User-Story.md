@@ -1,4 +1,4 @@
-## Importance des US:
+## Importance des US pour le client:
 🅾️ Très importante<br> <br>
 ✴️ Importante <br> <br>
 ♒ Très intéressante à implémenter<br> <br>
