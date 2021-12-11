@@ -8,6 +8,7 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Documentation sur l'authentification avec Kotlin](https://auth0.com/blog/get-started-with-android-authentication-using-kotlin-part-1/)
 * [Build Gradle](https://developer.android.com/studio/build)
 * [Playlist Tuto Kotlin](https://www.youtube.com/watch?v=F5u0WNozaWg&ab_channel=NadimGouia)
+* [Documentation Kotlin](https://www.journaldev.com/8988/android-studio-tutorial-hello-world-app)
 
 
 # Base de données 
