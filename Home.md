@@ -1,7 +1,7 @@
 Bienvenue sur le github de notre Projet d'Intégration!
 
 Nous sommes des étudiants en 3ème années en Technologie de l'Informatique a l'EPHEC.
-* Arthur Schameroth
+* Arthur Schamroth
 * Andréas Bombaert
 * Cédric De Dryver
 * Gaël Dieuzeide
