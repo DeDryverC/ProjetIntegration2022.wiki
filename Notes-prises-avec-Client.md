@@ -28,4 +28,17 @@ La réunion avec le client a permis de mettre en évidence certaines erreurs de 
 * Masquer les collectes finies (validées par le modérateur)
 
 
+# Réunion et démo du 11 Décembre 2021
+Personnes présentes : Le client et Vincent Brichant
+
+Le client est satisfait des dernière fonctionnalité ajoutée et est impressionné par la démonstration de la partie signal de notre projet. Conscient que nous avons d'autre projet et cours à coté, le client est satisfait de l'avancée du projet et de l'implication du groupe.
+
+Par contre il pense que nous aurions dût prendre plus de temps pour prendre en compte ses proposition de modification de la réunion précédente notamment le fait de lier directement les dépôts au collectes.
+
+La démonstration réalisée a permis de mettre en évidence certain élément a améliorer:
+* Il manque un rafraichissement de la carte lors de création/suppression de dépôts
+* Ajout de photos toujours non fonctionnel 
+* Il faudrait une option pour changer son pseudo
+* Il y a quelques problèmes de logique dans la gestion des points
+
 
