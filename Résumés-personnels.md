@@ -8,7 +8,8 @@ J'ai également pris beaucoup de temps pour essayer de comprendre le fonctionnem
 En conclusion, je dirais que ce projet m'a permis de me rendre compte de la complexité du développement mobile, et ce, malgré des outils particulièrement bien pensé et conçu pour celui-ci, je pense notamment aux views intégrées à Android Studio ou encore à Firebase et son environnement simpliste.<br>
 Egalement appris beaucoup sur comment travailler correctement en équipe et ce, sur Github et en physique lors de nos réunions à l'EPHEC. <br>
 Mais également, j'ai appris beaucoup de choses sur l'outil Github, proposant de nombreux outils tels que les branches d'un projet, les Pull Request, les déploiements automatiques, etc .  
-#
+# Louis Carlier
+Grâce à ce projet, j’ai eu l’opportunité de travailler avec des technologies de développement mobile (Android), technologies que je n’avais auparavant jamais exploitées. Apprendre de nouveaux langages est toujours bénéfique pour la suite et permet d’ajouter de nouvelles cordes à mon arc.  En plus de cela nous avons été amenés à devoir lier différentes technologies et différents concepts/cours. Cela a été très enrichissant car il nous a permis de gérer la réalisation d’un projet de plus grande envergure et demandant plus d’organisation que ce que nous avons dû réaliser les années précédentes. Je considère que ce projet fut un bon entrainement et m’a permis d’apprendre et de m’améliorer dans beaucoup d’aspects que je pourrais utiliser pour mon TFE.
 #
 #
 #
