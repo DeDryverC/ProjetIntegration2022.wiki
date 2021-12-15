@@ -17,7 +17,7 @@
 * faire une réunion avec le client pour lui montrer l'avancement du projet (week-end du 11-12 Décembre)
 
 
-# Sprint rétrospective (Louis)
+# Sprint rétrospective (Resp. Louis)
 Nous avons beaucoup travaillé sur le projet de traitement des signaux qui est intégré dans ce projet, ce qui fait que nous n'avons pas consacré beaucoup de temps au projet d'intégration. Cependant les Us perso sont presque toutes en train d'être finie et la branche main contient toutes les fonctionnalité finies des différentes US.
 
 Nous avons toujours une bonne communication mais sur le projet d'intégration nous ne travaillons pas beaucoup en collaboration étant donné que nous travaillons tous sur nos US perso.
