@@ -1,4 +1,4 @@
-## Sprint Meeting 1 : 21 octobre en présentiel (Resp. Arthur)
+# Sprint Meeting 1 : 21 octobre en présentiel (Resp. Arthur)
 
 Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de rattraper tout ce qui n'a pas été fait en terme de méthodologies de travail et de préparation du projet: 
  - priorité des user stories, 
@@ -11,7 +11,7 @@ Lors de ce meeting nous avons décidé que l'objectif pour ce sprint serait de r
 
 Bien entendu si nous avons le temps pour travailler sur l'application et ses fonctionnalités elle même cela serait la situation optimale.
 
-## Sprint Meeting 2 : jeudi 28 octobre sur Discord (Resp. Andréas)
+# Sprint Meeting 2 : jeudi 28 octobre sur Discord (Resp. Andréas)
 
 Nous avons prévu un meeting supplémentaire jeudi des vacances de Toussaint afin de revenir sur l’avancement du projet
 
@@ -23,9 +23,9 @@ D’un autre coté nous avons validé l’US 3 (connexion) et commencé l’US 8
 
 Par rapport aux tâches techniques, nous avons finis l’implémentation de la base de données.
 
-## Sprint meeting planning (Resp. Louis)
+# Sprint meeting planning (Resp. Louis)
 
-### Objectif pour le jeudi 4 Novembre 
+## Objectif pour le jeudi 4 Novembre 
 
 * Avoir terminé US 4 sauf le style
 * Avoir fortement avancé sur l’US 6 dans le bût de l’avoir finie pour le jeudi 11 Novembre
@@ -33,7 +33,7 @@ Par rapport aux tâches techniques, nous avons finis l’implémentation de la b
 * US11 : commencer et bien avancer dans l'implémentation de la boutique de contreparties
 * Avoir tous fait au moins un merge, un commit et une review
 
-### Objectif pour le jeudi 11 novembre
+## Objectif pour le jeudi 11 novembre
 
 * US6 : Terminée 
 * US4 : Envoi vers DB + Gestion de l'affichage sur la carte
@@ -47,7 +47,7 @@ Par rapport aux tâches techniques, nous avons finis l’implémentation de la b
 * Bon démarrage de nos US personnelles
 * Wiki bien complété par rapport aux sprints précédents
 
-## Sprint Retrospective (Resp. Cédric)
+# Sprint Retrospective (Resp. Cédric)
 
 * Continuer à bien avancer dans toutes les US que nous nous sommes fixés
 * Se documenter sur l'aspect traitement de signal du projet et proposer une solution
