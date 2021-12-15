@@ -177,14 +177,14 @@ Les boutons de modérations des publications et de sanction sur le profils seron
 <details>
 
 ## Description:<br>
-En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y ajouter des nouveaux participants, d'y fixer une date et une heure, un emplacement. <br>
-Les autres utilisateurs connectés pourront voir les collectes organisées à proximité et s'y ajouter en tant que participants.
+En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y fixer une date et une heure, un emplacement. <br>
+Les autres utilisateurs connectés pourront voir les collectes organisées à proximité.
 
 ## Prérequis :
-- [ ] Base de données mise en place, afin de permettre l'envoi des collectes vers la DB pour que cette collecte puisse être visible par d'autres utilisateurs.
-- [ ] Utilisateur connecté (US de connexion)
-- [ ] Page d'accueil (US de page d'accueil), sur laquelle nous retrouverons la carte, la barre de navigation, les paramètres.
-- [ ] Mise en place du système de mail, afin de permettre l'envoi de mail lors des invitations aux collectes.
+- [x] Base de données mise en place, afin de permettre l'envoi des collectes vers la DB pour que cette collecte puisse être visible par d'autres utilisateurs.
+- [x] Utilisateur connecté (US de connexion)
+- [x] Page d'accueil (US de page d'accueil), sur laquelle nous retrouverons la carte, la barre de navigation, les paramètres.
+- [x] Mise en place du système de mail, afin de permettre l'envoi de mail lors des invitations aux collectes.
 
 ## Scénario : 
 * Pour accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes options en bas de l'écran, soit en cliquant sur un dépôt directement sur la carte.
@@ -196,8 +196,8 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 * L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet.
 * L'user story sera validée lorsque l'utilisateur pourra préciser l'heure et le point de rendez vous sur l'onglet des organisations.
 * L'user story sera validée lorsque l'utilisateur pourra partager sa collecte sur l'application après avoir rentré les informations.
-* L'user story sera validée lorsque les utilisateurs proches de la collecte recevront une notification leur signalant l'organisation de celle-ci.
-* Un formulaire composé d'un champ Nom, emplacement de dépôt, date et heure, participants.
+* L'user story sera validée lorsque les utilisateurs proches de la collecte pourront visualiser celle-ci sur une page.
+* Un formulaire composé d'un champ Nom, emplacement de dépôt, date et heure, description, localisation.
 * Lors de l'envoi du formulaire, la collecte est correctement enregistrée dans la base de données.
 
 ## Tâches Techniques:
