@@ -190,7 +190,7 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 * En tant qu'utilisateur, je souhaite accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes pages, soit en cliquant sur un dépôt directement sur la carte.
 * En tant qu'utilisateur je souhaite pouvoir ajouter de nouvelles collectes à la base de données avec des données complètes et concrètes.
 * En tant qu'utilisateur je veux recevoir des messages d'erreur lorsque je complète mal le formulaire d'ajout de collecte.
-* En tant qu'utilisateur non connecté et que je veux organiser une collecte, en cliquant sur le dépôt sur la carte, cela me redirigera vers un onglet de connexion/inscription.
+* En tant qu'utilisateur, je souhaite pouvoir ajouter une image d'illustration à ma collecte que celle-ci soit stockée dans la base de données.
 
 ## Critères de validation:
 * L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet.
