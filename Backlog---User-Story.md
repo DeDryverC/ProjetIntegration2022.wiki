@@ -187,10 +187,10 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 - [x] Mise en place du système de mail, afin de permettre l'envoi de mail lors des invitations aux collectes.
 
 ## Scénario : 
-* Pour accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes options en bas de l'écran, soit en cliquant sur un dépôt directement sur la carte.
-* Une fois une collecte organisée, un message d'enregistrement apparaît à l'écran et un mail est envoyé à l'organisateur. Une notification est également envoyée aux utilisateurs situés à proximité de la collecte.
-* En cas d'une mise en place d'une collecte autour d'un dépôt trop éloigné de votre position ou à une heure inappropriée, un message d'erreur apparaît à l'écran.
-* Si je suis un utilisateur non connecté et que je veux organiser une collecte, en cliquant sur le dépôt sur la carte, cela me redirigera vers un onglet de connexion/inscription.
+* En tant qu'utilisateur, je souhaite accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes pages, soit en cliquant sur un dépôt directement sur la carte.
+* En tant qu'utilisateur je souhaite pouvoir ajouter de nouvelles collectes à la base de données avec des données complètes et concrètes.
+* En tant qu'utilisateur je veux recevoir des messages d'erreur lorsque je complète mal le formulaire d'ajout de collecte.
+* En tant qu'utilisateur non connecté et que je veux organiser une collecte, en cliquant sur le dépôt sur la carte, cela me redirigera vers un onglet de connexion/inscription.
 
 ## Critères de validation:
 * L'user story sera validée lorsque l'utilisateur pourra organiser une collecte via l'onglet prévu à cet effet.
