@@ -184,7 +184,7 @@ Les autres utilisateurs connectés pourront voir les collectes organisées à pr
 - [x] Base de données mise en place, afin de permettre l'envoi des collectes vers la DB pour que cette collecte puisse être visible par d'autres utilisateurs.
 - [x] Utilisateur connecté (US de connexion)
 - [x] Page d'accueil (US de page d'accueil), sur laquelle nous retrouverons la carte, la barre de navigation, les paramètres.
-- [x] Mise en place du système de mail, afin de permettre l'envoi de mail lors des invitations aux collectes.
+- [x] Mise en place du système d'inscription, afin de ne pas permettre le spam de création de collecte.
 
 ## Scénario : 
 * En tant qu'utilisateur, je souhaite accéder à cet onglet d'organisation de collecte, l'utilisateur devra soit cliquer sur un icône placé dans la liste des différentes pages, soit en cliquant sur un dépôt directement sur la carte.
