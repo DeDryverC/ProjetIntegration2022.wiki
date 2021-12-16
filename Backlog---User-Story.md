@@ -172,13 +172,13 @@ Les boutons de modérations des publications et de sanction sur le profils seron
 
 </details>
 
-# US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs de ma région
+# US6 - En tant qu'utilisateur je veux pouvoir organiser une collecte de déchets afin de faire une action citoyenne avec d'autres utilisateurs 
 ✴️
 <details>
 
 ## Description:<br>
-En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en cliquant sur le dépôt en question sur la carte, d'y fixer une date et une heure, un emplacement. <br>
-Les autres utilisateurs connectés pourront voir les collectes organisées à proximité.
+En tant qu'utilisateur connecté je veux pouvoir organiser une collecte de déchets sur une application mobile via un onglet prévu à cet effet, ou en créant un dépôt sur la carte, d'y fixer une date et une heure, un emplacement. <br>
+Les autres utilisateurs connectés pourront voir les collectes organisées dans une page dédiée.
 
 ## Prérequis :
 - [x] Base de données mise en place, afin de permettre l'envoi des collectes vers la DB pour que cette collecte puisse être visible par d'autres utilisateurs.
