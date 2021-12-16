@@ -429,8 +429,9 @@ Nous devrons ajouter dans le menu d'inscription et de connexion, plusieurs bouto
 10h
 
 </details>
+
 # US15 En tant qu'utilisateur je veux pouvoir supprimé un dépôt que j'ai créé
-⏺️❎ 
+✴️
 <details>
 
 ## Contexte :
@@ -453,7 +454,30 @@ Depuis la page de description du dépôt un bouton sera disponible pour supprime
 
 </details>
 
+# US 16 - En tant qu'utilisateur je veux pouvoir accéder au informations du dépôt afin d'en savoir plus sur ce dernier
+✴️
+<details>
 
+## Contexte :
+Un utilisateur connecté souhaite avoir des information supplémentaire concernant un dépôt spécifique
+
+
+## Description :
+Depuis l'activité Maps l'utilisateur a accès à une popup qui lui fournis le nom et la description de ce dépôt.
+
+Si l'utilisateur fait un longClick sur cette popup il est redirigé vers une page de description du dépôt contenant en plus la quantité de déchet et la/les photos si le créateur du dépôt en a mis.
+
+
+## Critère de validation :
+* La popup contient bien le nom et la description du dépôt
+* La page de description contient les images si il y en a
+* La page de description contient bien le nom, la description et la quantité de déchet du dépôt
+
+
+## Estimation du temps :
+15h
+
+</details>
 
 
 
