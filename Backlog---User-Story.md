@@ -428,7 +428,30 @@ Nous devrons ajouter dans le menu d'inscription et de connexion, plusieurs bouto
 ## Estimation du temps :
 10h
 
-</details
+</details>
+# US15 En tant qu'utilisateur je veux pouvoir supprimé un dépôt que j'ai créé
+⏺️❎ 
+<details>
+
+## Contexte :
+Un utilisateur connecté souhaite supprimé un dépôt qu'il a lui même créé. Cette suppression n'est disponible que depuis la page de description de dépôt
+
+## Prérequis :
+* Création de dépôt fonctionnelle 
+* Page de description de dépôt fonctionnelle
+
+## Description :
+Depuis la page de description du dépôt un bouton sera disponible pour supprimer le dépôt. Si l'utilisateur est bien le créateur du dépôt, le dépôt est supprimé et l'utilisateur reviens sur la page maps.
+
+
+## Critère de validation :
+* L'US est valide si le dépôt est bien supprimé de la DB
+
+
+## Estimation du temps :
+10h
+
+</details>
 
 
 
