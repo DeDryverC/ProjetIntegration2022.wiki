@@ -41,4 +41,15 @@ La démonstration réalisée a permis de mettre en évidence certain élément a
 * Il faudrait une option pour changer son pseudo
 * Il y a quelques problèmes de logique dans la gestion des points
 
+#  Réunion et démo finale du 21 Décembre 2021
+Personnes présentes : Le client et tous les membres du groupe 
 
+Nous avons fait une démonstration finale de notre projet qui a permis de montrer l'entièreté des fonctionnalités présente dans la version finale du projet.
+
+Bien conscient que nous ne sommes pas une équipe travaillant à temps plein sur ce projet, le client est satisfait de la totalité du travail réalisé par le groupe et considère que le projet est globalement fidèle à sa vision initiale.
+
+* Le rafraichissement de la map est bien mais est un peu trop lent
+* Le client est satisfait du fait de pouvoir supprimer le compte
+* Le client est satisfait de l'interface de modération
+* Le client est mécontent du fait que l'utilisateur ne peut toujours pas ajouter une photo lors de la création de dépôt
+* Le client est vraiment satisfait de la réussite de l'intégration du projet de signal dans l'application
