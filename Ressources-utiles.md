@@ -45,3 +45,18 @@ Sur cette page se trouve de nombreux liens consultés dans le cadre de ce projet
 * [Aide mémoire Git](https://gist.github.com/aquelito/8596717)
 * [Git: création de branches](https://www.git-tower.com/learn/git/faq/create-branch)
 * [Introduction a Github Action et aux Worflows](https://www.youtube.com/watch?v=K9w01h4-Wnc&t=908s)
+
+
+# Rapport de sécurité
+
+*[PDF sur la sécurité d'Auth0](https://assets.ctfassets.net/kbkgmx9upatd/2KxmM5BICQ4GKgeIwA0sKu/d4f59bd579803593edcd571f1aa92ef0/Auth0_Platform_Operations.pdf)
+*[Auth0 Hashing Bcrypt](https://auth0.com/blog/hashing-in-action-understanding-bcrypt/)
+*[Salage wikipedia](https://fr.wikipedia.org/wiki/Salage_(cryptographie))
+*[Rainbow Table wikipedia](https://fr.wikipedia.org/wiki/Salage_(cryptographie))
+*[ISO 27001](https://www.iso.org/fr/isoiec-27001-information-security.html)
+*[SOC - Controle systeme et d'organisation](https://docs.microsoft.com/fr-fr/compliance/regulatory/offering-soc-3)
+*[ISO 27018](https://fr.wikipedia.org/wiki/ISO/CEI_27018)
+*[Redondance Auth0](https://auth0.com/availability-trust)
+*[DRP RTO RPO Firebase](https://cloud.google.com/architecture/dr-scenarios-planning-guide)
+*[Sécurité Firebase](https://firebase.google.com/support/privacy)
+
