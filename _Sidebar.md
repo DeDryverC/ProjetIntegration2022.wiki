@@ -3,7 +3,7 @@
 * [Gestionnaire de sources](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Ressources-utiles)
 * [Trello](https://trello.com/b/Pm1fHYFV/projet-dint%C3%A9gration)
 * [Clockify](https://clockify.me/tracker)
-* [Vidéo de présentation](https://www.youtube.com/watch?v=9IAXainN_wc&t=94s&ab_channel=C%C3%A9dricDeDryver)
+* [Vidéo de présentation](https://youtu.be/tS4qWT_pLEU)
 
 # Projet
 * [Description et maquettes/schémas](https://github.com/DeDryverC/ProjetIntegration2022/wiki/Description-Projet)
