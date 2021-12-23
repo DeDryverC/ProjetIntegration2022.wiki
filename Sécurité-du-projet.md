@@ -43,3 +43,6 @@ Comme nous utilisons Auth0 qui nous permet d'éviter la gestion de compte et de 
 ## 4 RGPD
 
 Voir section RGPD
+
+Voici le rapport complet de notre sécurité : 
+[Rapport](https://github.com/DeDryverC/ProjetIntegration2022/blob/main/RapportProjetSecurite.pdf)
