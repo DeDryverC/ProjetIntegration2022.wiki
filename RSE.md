@@ -1,4 +1,5 @@
-La problématique: Aujourd'hui dans nos villes nous retrouvons trop souvent des dépôts de déchets sauvages, les gens ne prennent pas assez les transports en commun et le tri des déchets n'est toujours pas aussi répandu qu'il le devrait.
+## La problématique
+Aujourd'hui dans nos villes nous retrouvons trop souvent des dépôts de déchets sauvages, les gens ne prennent pas assez les transports en commun et le tri des déchets n'est toujours pas aussi répandu qu'il le devrait.
 
 ## Notre projet couvre les ODD suivantes:
 * OBJECTIF 11 : VILLES ET COMMUNAUTÉS DURABLES
