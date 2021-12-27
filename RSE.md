@@ -1,5 +1,18 @@
-Notre application rentre totalement dans les 3 domaines de la RSE pour plusieurs raisons:
+La problématique: Aujourd'hui dans nos villes nous retrouvons trop souvent des dépôts de déchets sauvages, les gens ne prennent pas assez les transports en commun et le tri des déchets n'est toujours pas aussi répandu qu'il le devrait.
 
+## Notre projet couvre les ODD suivantes:
+* OBJECTIF 11 : VILLES ET COMMUNAUTÉS DURABLES
+* OBJECTIF 12 : CONSOMMATION ET PRODUCTION DURABLES (Tri)
+
+## Cibles
+* Les personnes utilisant régulièrement les transports en commun
+* Les étudiants sur le fil qui cherchent par tous les moyens à économiser de l'argent
+* Les personnes n'utilisant pas les transports en commun pour favoriser les transports individuels alors que ce n'est pas nécessaire
+* Le grand public
+* Les personnes de passage dans une région et ne sachant pas comment trier leurs déchets en fonction de celle-ci
+* Les écologistes
+
+## Impact sociétal, social et/ou environnemental
 ### Social 
 Le projet vise à faciliter l'organisation d'actions citoyennes en fournissant aux gens un outil pratique pour cela. A travers l'application, les utilisateurs peuvent contribuer au bien-être de tout le monde en nettoyant leur ville/campagne mais aussi en réduisant leur empreinte carbone.<br>
 Les personnes prenant les transports en commun auraient droit à un plus petit gain de point que s'ils participaient à une collecte de déchets, mais ils seraient tout de même récompensés et pourront dépenser leurs points dans des gains.<br>
